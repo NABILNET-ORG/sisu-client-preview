@@ -3,7 +3,38 @@ for (const card of document.querySelectorAll('[data-player]')) {
   const get = selector => card.querySelector(selector);
   const v = get('video'), quality = get('.quality'), lang = get('.lang');
   const caption = get('.caption'), film = window.SisuFilms[card.dataset.player];
-  const stage = get('.stage'), expand = get('button'), notice = get('[role=status]');
+  const stage = get('.stage'), expand = get('.controls button'), notice = get('[role=status]');
+  const cover = get('.cover');
+  if (cover) {
+    const image = new Image();
+    image.src = v.poster;
+    image.alt = '';
+    const time = document.createElement('span');
+    time.className = 'duration';
+    time.textContent = '0:30';
+    const play = document.createElement('span');
+    play.className = 'play-disc';
+    cover.append(image,time,play);
+    function showCover(visible) {
+      const focused = document.activeElement === (visible ? v : cover);
+      cover.hidden = !visible;
+      v.inert = visible;
+      if (focused) (visible ? cover : v).focus({preventScroll:true});
+    }
+    showCover(true);
+    cover.onclick = () => {
+      notice.textContent = '';
+      if (v.ended) v.currentTime = 0;
+      v.play().catch(error => {
+        if (error.name !== 'AbortError') {
+          showCover(true);
+          notice.textContent = 'Video unavailable. Try the other resolution.';
+        }
+      });
+    };
+    v.addEventListener('play',() => showCover(false));
+    v.addEventListener('ended',() => showCover(true));
+  }
   let group, animation, resume;
   function fit() {
     if (caption.hidden) return;
@@ -46,7 +77,7 @@ for (const card of document.querySelectorAll('[data-player]')) {
   for (const e of ['pause','seeking','seeked','timeupdate','ended','loadeddata']) v.addEventListener(e,sync);
   lang.onchange = sync;
   quality.onchange = () => {
-    resume ??= {time:v.currentTime, play:!v.paused && !v.ended, rate:v.playbackRate};
+    resume ??= {time:v.ended ? 0 : v.currentTime, play:!v.paused && !v.ended, rate:v.playbackRate};
     notice.textContent = '';
     v.preload = 'auto';
     v.src = 'media/' + card.dataset.player + '-' + quality.value + '.mp4';

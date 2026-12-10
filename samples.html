@@ -9,6 +9,8 @@
   <meta name="description" content="AI video tests for SISU Real Estate Dubai, with English and Arabic captions.">
   <title>Sample videos | SISU Real Estate Dubai</title>
   <style>
+    @font-face{font-family:"Instrument Serif";src:url("assets/fonts/instrument-serif.woff2") format("woff2");font-display:swap}
+    @font-face{font-family:"Instrument Serif";src:url("assets/fonts/instrument-serif-italic.woff2") format("woff2");font-style:italic;font-display:swap}
     :root {
       --background: #f8f5ed;
       --surface: #fffcf6;
@@ -102,7 +104,7 @@
     }
     .gallery {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: clamp(0.85rem, 1.6vw, 1.35rem);
       margin-bottom: clamp(2rem, 5vw, 4.5rem);
     }
@@ -126,6 +128,41 @@
       object-fit: contain;
     }
     .frame video:focus-visible { outline-offset: -4px; }
+    .cover {
+      position:absolute; inset:0; z-index:1; width:100%; height:100%;
+      padding:0; border:0; overflow:hidden; text-align:left; isolation:isolate;
+      background:var(--ink); color:#fffaf0; cursor:pointer;
+    }
+    .cover:focus-visible{outline:3px solid #ffcc96;outline-offset:-5px}
+    .cover img,.cover::before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+    .cover::before{
+      content:"";z-index:-1;
+      background:linear-gradient(180deg,rgba(8,16,15,.38),transparent 22%,transparent 44%,rgba(6,18,14,.36) 62%,rgba(8,23,18,.97) 100%);
+    }
+    .cover::after{
+      content:"";position:absolute;left:6.5%;top:3.7%;width:18%;aspect-ratio:532/446;
+      background:url("assets/sisu-logo.png") center/contain no-repeat;
+      filter:brightness(0) invert(1) drop-shadow(0 1px 4px #172c254d);
+    }
+    .duration{position:absolute;top:4%;right:6%;font:600 4cqw/1 Arial,sans-serif;letter-spacing:.04em;color:#fff;padding:1.8cqw 2.5cqw;background:#10221bd4;border-radius:1.6cqw}
+    .cover-copy{position:absolute;inset:auto 6.5% 5%;display:flex;flex-direction:column;align-items:flex-start}
+    .cover-name{display:flex;align-items:center;gap:3cqw;font:700 3.65cqw/1.4 Arial,sans-serif;letter-spacing:.135em;text-transform:uppercase;color:#ffe2bc;text-shadow:0 1px 5px #0009;margin-bottom:3cqw}
+    .cover-name::before{content:"";width:8cqw;height:1px;background:currentColor}
+    .cover-title{font:400 15cqw/.98 "Instrument Serif",Georgia,serif;letter-spacing:-.03em;text-shadow:0 1px 8px #08181144}
+    .cover-title em{display:block;color:#f9d6b1}
+    .play-disc{
+      position:absolute;top:53%;left:50%;transform:translate(-50%,-50%);
+      width:19cqw;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;
+      border:1px solid #fff9;background:#10211d80;backdrop-filter:blur(8px);
+      box-shadow:0 5px 20px #0002;
+    }
+    .play-disc::after{content:"";margin-left:1.2cqw;border-block:3cqw solid transparent;border-left:4.6cqw solid currentColor}
+    .cover:is(:hover,:focus-visible) .play-disc{color:var(--ink);background:#ffedcf;border-color:#ffedcf}
+    @media(prefers-reduced-motion:no-preference){
+      .play-disc{transition:background .2s,color .2s,border-color .2s}
+      .cover img{transition:transform .6s ease}
+      .cover:hover img{transform:scale(1.025)}
+    }
     .frame video::cue {
       background-color: rgba(13, 25, 21, 0.92);
       color: white;
@@ -214,7 +251,7 @@
     }
     .skip-link:focus { transform: none; }
 
-    @media (max-width: 63rem) {
+    @media (max-width: 70rem) {
       .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .frame { max-height: 37rem; }
     }
@@ -222,7 +259,7 @@
       .wide { grid-template-columns: minmax(0, 1fr); }
       .still-grid { grid-template-columns: minmax(0, 1fr); }
     }
-    @media (max-width: 32rem) {
+    @media (max-width: 38rem) {
       .gallery { grid-template-columns: minmax(0, 1fr); }
       .site-header .wrap { padding-block: 0.85rem; }
     }
@@ -241,7 +278,8 @@
     .stage:is(:fullscreen,.maximized) .frame{width:min(100vw,calc((100dvh - 146px - env(safe-area-inset-bottom))*.5625))}
     .stage:is(:fullscreen,.maximized) .controls{width:min(100%,400px)}
     @media(orientation:landscape) and (max-height:550px){.stage:is(:fullscreen,.maximized){flex-direction:row}.stage:is(:fullscreen,.maximized) .frame{width:56.25dvh}.stage:is(:fullscreen,.maximized) .controls{width:50vw}}
-    @media(min-width:63.01rem){.gallery{max-width:1140px;margin-inline:auto}}
+    @media(min-width:70.01rem){.gallery{max-width:1280px;margin-inline:auto}}
+    @media(max-width:79rem){.controls select{font-size:13px;padding-inline:2px}.controls{grid-template-columns:2fr 3fr;padding-inline:8px;gap:6px}}
   .sisu-mark{display:block;width:clamp(82px,8vw,110px);height:auto}
 .wordmark{display:inline-block;padding-block:12px}
 @media(max-width:620px){.wordmark{padding:0}.sisu-mark{width:80px}}
@@ -276,6 +314,9 @@
         <div class="stage">
           <div class="frame">
             <video playsinline controls controlslist="nofullscreen noremoteplayback" disablepictureinpicture preload="none" poster="media/omar.jpg" aria-label="Omar Zein · The second viewing" src="media/omar-1080p.mp4"></video>
+            <button class="cover" type="button" hidden aria-label="Play Omar Zein’s video on second viewings">
+              <span class="cover-copy"><span class="cover-name">Omar Zein</span><span class="cover-title">Why visit <em>twice?</em></span></span>
+            </button>
             <div class="caption" hidden></div>
           </div>
           <div class="controls">
@@ -291,6 +332,9 @@
         <div class="stage">
           <div class="frame">
             <video playsinline controls controlslist="nofullscreen noremoteplayback" disablepictureinpicture preload="none" poster="media/racha.jpg" aria-label="Racha Al Banna · Inside the villa" src="media/racha-1080p.mp4"></video>
+            <button class="cover" type="button" hidden aria-label="Play Racha Al Banna’s villa tour">
+              <span class="cover-copy"><span class="cover-name">Racha Al Banna</span><span class="cover-title">Inside <em>the villa</em></span></span>
+            </button>
             <div class="caption" hidden></div>
           </div>
           <div class="controls">
@@ -306,6 +350,9 @@
         <div class="stage">
           <div class="frame">
             <video playsinline controls controlslist="nofullscreen noremoteplayback" disablepictureinpicture preload="none" poster="media/houssam.jpg" aria-label="Houssam Naaman · The walk to the metro" src="media/houssam-1080p.mp4"></video>
+            <button class="cover" type="button" hidden aria-label="Play Houssam Naaman’s video on the walk to the metro">
+              <span class="cover-copy"><span class="cover-name">Houssam Naaman</span><span class="cover-title">How far is <em>the metro?</em></span></span>
+            </button>
             <div class="caption" hidden></div>
           </div>
           <div class="controls">
@@ -316,6 +363,24 @@
           <div role="status"></div>
         </div>
         <div class="body"><p class="type">Houssam Naaman · 30 sec</p><h2 id="title-houssam">The walk to the metro</h2><p class="description">Check the building exit and street crossings before you trust the view from upstairs.</p></div>
+      </article>
+      <article class="card" data-player="abed" aria-labelledby="title-abed">
+        <div class="stage">
+          <div class="frame">
+            <video playsinline controls controlslist="nofullscreen noremoteplayback" disablepictureinpicture preload="none" poster="media/abed.jpg" aria-label="Abed Al Haj · At the sales gallery" src="media/abed-1080p.mp4"></video>
+            <button class="cover" type="button" hidden aria-label="Play Abed Al Haj’s comparison of two villa plots">
+              <span class="cover-copy"><span class="cover-name">Abed Al Haj</span><span class="cover-title">Two villas, <em>two views</em></span></span>
+            </button>
+            <div class="caption" hidden></div>
+          </div>
+          <div class="controls">
+            <label>Captions<select class="lang"><option value="off">Off</option><option value="en" selected>English</option><option value="ar" lang="ar">العربية</option></select></label>
+            <label>Resolution<select class="quality"><option value="1080p" selected>1080p Upscaled</option><option value="480p">480p Original</option></select></label>
+            <button type="button">Full screen</button>
+          </div>
+          <div role="status"></div>
+        </div>
+        <div class="body"><p class="type">Abed Al Haj · 30 sec</p><h2 id="title-abed">At the sales gallery</h2><p class="description">Compare two identical floor plans and see how the view beyond each garden changes your privacy.</p></div>
       </article>
     </div>
     <section class="stills" id="still-concepts" aria-labelledby="still-heading">
