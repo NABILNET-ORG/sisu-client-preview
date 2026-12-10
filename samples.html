@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#f8f5ed">
   <meta name="description" content="AI video tests for SISU Real Estate Dubai, with English and Arabic captions.">
-  <title>Sample videos | SISU Real Estate Dubai</title>
+  <title>Sample videos and social media | SISU Real Estate Dubai</title>
   <style>
     @font-face{font-family:"Instrument Serif";src:url("assets/fonts/instrument-serif.woff2") format("woff2");font-display:swap}
     @font-face{font-family:"Instrument Serif";src:url("assets/fonts/instrument-serif-italic.woff2") format("woff2");font-style:italic;font-display:swap}
@@ -204,40 +204,24 @@
       letter-spacing: -0.04em;
       line-height: 1.05;
     }
-    .still-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: clamp(0.85rem, 1.6vw, 1.35rem);
-      margin-top: 1.2rem;
-    }
-    .still {
-      display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
-      align-items: center;
-      border: 1px solid var(--line);
-      border-radius: 0.75rem;
-      background: var(--surface);
-    }
-    .still img {
-      display: block;
-      width: 100%;
-      height: auto;
-      border-radius: 0.75rem 0 0 0.75rem;
-    }
-    .still-copy { padding: clamp(0.8rem, 2.2vw, 1.8rem); }
-    .still h3 {
-      margin: 0;
-      font-size: clamp(1.4rem, 3vw, 2.5rem);
-      letter-spacing: -0.04em;
-      line-height: 1.03;
-    }
-    .still-copy .description { margin-bottom: 0.85rem; }
-    .still-copy a {
-      color: var(--accent);
-      font-size: 0.85rem;
-      font-weight: 750;
-      text-underline-offset: 0.25em;
-    }
+
+    .still-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2vw,1.75rem);margin-top:2rem}
+    .still {display:flex;flex-direction:column;min-width:0}
+    .still a {position:relative;display:block;border-radius:10px;overflow:hidden;background:var(--surface)}
+    .still img {display:block;width:100%;height:auto}
+    .still a span {position:absolute;right:12px;bottom:12px;padding:7px 11px;background:#132d28e8;color:#fff;border-radius:2rem;font-size:.8rem;opacity:0}
+    .still a:hover span,.still a:focus-visible span{opacity:1}
+    .still .type {margin:1.3rem 0 .6rem;line-height:1.45}
+    .still h3{margin:0;font-size:clamp(1.95rem,2.8vw,2.7rem);letter-spacing:-.025em;line-height:1.06;text-wrap:pretty}
+    .still .description{margin-bottom:.5rem;max-width:42ch}
+    .stills>.description{max-width:82ch;font-size:1rem}
+    .stills .notice{color:var(--muted);font-size:.83rem;line-height:1.5;margin:1.6rem 0 0}
+    .proof{padding:0;background:var(--ink);color:var(--surface);border:0;border-radius:10px;max-width:min(92vw,70vh);max-height:95dvh;overflow:auto}
+    .proof::backdrop{background:#071711df}
+    .proof img{display:block;width:100%;height:auto}
+    .proof div{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;gap:1rem;font-size:.9rem}
+    .proof button{border:1px solid #ffffff80;color:inherit;background:transparent;border-radius:99px;cursor:pointer;padding:8px 14px}
+    @media(max-width:50rem){.still-grid{grid-template-columns:1fr;gap:2rem}.still{max-width:30rem;margin:auto}.stills h2{text-wrap:pretty}}
     .site-footer { border-top: 1px solid var(--line); }
     .site-footer .brand-name { font-size: 0.86rem; color: var(--muted); }
     .skip-link {
@@ -328,7 +312,7 @@
       <aside class="disclosure">To keep testing costs and credit use low, we generated each video at 480p and upscaled it to 1080p. Compare both versions under Resolution without losing your place. English and Arabic captions are optional. We can generate the final films at a higher native resolution agreed with SISU.</aside>
       <div class="sample-links">
         <a class="jump-link" href="#podcast">Watch the podcast</a>
-        <a class="jump-link" href="#still-concepts">Jump to the still creative concepts</a>
+        <a class="jump-link" href="#still-concepts">Social Media &amp; Advertising Samples</a>
       </div>
     </div>
 
@@ -428,29 +412,53 @@
       </article>
     </div>
     <section class="stills" id="still-concepts" aria-labelledby="still-heading">
-      <h2 id="still-heading">Still creative concepts</h2>
-      <p class="description">An organic post and a paid placement mockup for review. Both use generated property imagery.</p>
+      <h2 id="still-heading">Social Media &amp; Advertising Samples</h2>
+      <p class="description">Two posts introduce your agents through the advice they give. The third invites villa owners to talk to your team about selling. Select any design to view it in full.</p>
       <div class="still-grid">
         <article class="still">
-          <img src="media/social-checklist.jpg" alt="Organic post mockup with a generated villa interior and a tip to try your daily route before judging the finishes." width="720" height="900" loading="lazy">
-          <div class="still-copy">
-            <p class="type">Organic post prototype</p>
-            <h3>The 5-minute layout test</h3>
-            <p class="description">A viewing tip designed for a shareable feed post.</p>
-            <a href="media/social-checklist.jpg" aria-label="Open full-quality image of The 5-minute layout test">Open full-quality image</a>
-          </div>
+          <a href="media/sisu-omar-post.jpg" aria-label="Enlarge Meet Omar Zein"><img src="media/sisu-omar-post.jpg" width="1080" height="1350" alt="Omar Zein in his Dubai office. One villa. Two visits. See it again at rush hour." loading="lazy"><span>Enlarge ↗</span></a>
+          <p class="type">Agent spotlight</p>
+          <h3>Meet Omar Zein</h3>
+          <p class="description">Omar explains why he’d revisit a villa at rush hour. What changes on the drive home when everyone else is heading back, too?</p>
         </article>
         <article class="still">
-          <img src="media/paid-community.jpg" alt="Paid creative mockup with a generated terrace and an invitation to explore a SISU community briefing." width="720" height="900" loading="lazy">
-          <div class="still-copy">
-            <p class="type">Paid creative prototype</p>
-            <h3>Find the fit for your week</h3>
-            <p class="description">A community briefing invitation for a proposed paid placement.</p>
-            <a href="media/paid-community.jpg" aria-label="Open full-quality image of Find the fit for your week">Open full-quality image</a>
-          </div>
+          <a href="media/sisu-racha-post.jpg" aria-label="Enlarge A privacy check with Racha"><img src="media/sisu-racha-post.jpg" width="1080" height="1350" alt="Racha Al Banna beside the entrance of a villa. From the front door, what can guests see?" loading="lazy"><span>Enlarge ↗</span></a>
+          <p class="type">Buyer guide</p>
+          <h3>A privacy check with Racha</h3>
+          <p class="description">Stand at the entrance before you step inside. Racha shows buyers how to check which parts of the home a guest can see.</p>
+        </article>
+        <article class="still">
+          <a href="media/sisu-seller-post.jpg" aria-label="Enlarge A conversation about price"><img src="media/sisu-seller-post.jpg" width="1080" height="1350" alt="A shaded villa terrace. What could your villa sell for? Ask SISU for a price review." loading="lazy"><span>Enlarge ↗</span></a>
+          <p class="type">Paid ad · Dubai villa owners</p>
+          <h3>A conversation about price</h3>
+          <p class="description">Thinking of selling? Share your community and villa type with SISU on WhatsApp to discuss how recent sales compare with your home.</p>
         </article>
       </div>
+      <p class="notice">Preview designs for Instagram and Facebook · AI-assisted visuals · Illustrative properties · 1080 × 1350 px</p>
+      <dialog class="proof" aria-label="Full-size social media design">
+        <img alt="" width="1080" height="1350">
+        <div><a download>Download image ↓</a><button type="button">Close ×</button></div>
+      </dialog>
     </section>
+    <script>
+      const proof = document.querySelector('.proof');
+      if (typeof proof.showModal === 'function') {
+        for (const link of document.querySelectorAll('.still a')) {
+          link.addEventListener('click', event => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            const image = proof.querySelector('img');
+            image.src = link.href;
+            image.alt = link.querySelector('img').alt;
+            proof.querySelector('a').href = link.href;
+            proof.showModal();
+            proof.querySelector('button').focus({preventScroll:true});
+          });
+        }
+        proof.querySelector('button').onclick = () => proof.close();
+        proof.addEventListener('click', event => { if (event.target === proof) proof.close(); });
+      }
+    </script>
   </main>
 
   <footer class="site-footer">
