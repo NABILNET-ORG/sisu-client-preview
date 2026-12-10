@@ -4,117 +4,126 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#1e261f">
-  <meta name="description" content="A private SISU Real Estate Dubai landing page concept with an interactive villa film and a demonstration community explorer.">
-  <title>SISU Real Estate Dubai | Landing page concept</title>
-  <link rel="stylesheet" href="landing.css">
-  <script src="landing.js" defer></script>
+  <title>SISU Real Estate | Find your place in Dubai</title>
+  <link rel="icon" href="assets/sisu-logo.png">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <a class="skip-link" href="#communities">Skip to community explorer</a>
-  <main>
-    <section class="film-track" aria-labelledby="hero-heading">
-      <div class="film-stage">
-        <video class="film-video" data-src="media/hero.mp4" poster="media/hero.jpg" muted playsinline preload="auto" aria-hidden="true"></video>
-        <header class="site-header">
-          <a class="wordmark" href="index.html" aria-label="SISU Real Estate Dubai home">
-            <span>SISU</span>
-            <small>REAL ESTATE · DUBAI</small>
-          </a>
-          <nav class="header-nav" aria-label="Concept pages">
-            <a href="#communities">Communities</a>
-            <a class="nav-button" href="proposal.html">View proposal <span aria-hidden="true">→</span></a>
-          </nav>
-        </header>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="SISU Real Estate home">
+        <img src="assets/sisu-logo.png" width="532" height="446" alt="SISU Real Estate">
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#properties">Properties</a>
+        <a href="https://www.sisudubai.com/communities">Communities</a>
+        <a href="#about">About SISU</a>
+      </nav>
+      <a class="button button-outline header-contact" href="https://www.sisudubai.com/contact-us">Contact SISU <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
 
-        <div class="hero-inner">
-          <div class="hero-copy">
-            <p class="eyebrow hero-kicker">Private website concept</p>
-            <h1 id="hero-heading">Dubai homes,<br><em>in closer view.</em></h1>
-            <p class="hero-summary">Explore villas, townhouses and the neighbourhoods around them.</p>
-            <a class="button button-light" href="#communities">Explore communities <span aria-hidden="true">↓</span></a>
-          </div>
-        </div>
-
-        <div class="film-footer">
-          <p class="media-caption"><span class="caption-dot" aria-hidden="true"></span>AI-generated villa concept · Fictional property</p>
-          <div class="film-controls" role="group" aria-label="Villa film controls" hidden>
-            <button type="button" class="film-button" data-step="-1" aria-label="Previous point in the film"><span aria-hidden="true">←</span></button>
-            <div class="film-progress">
-              <span class="film-help">Scroll to explore</span>
-              <span class="film-meter" aria-hidden="true"><span></span></span>
-            </div>
-            <button type="button" class="film-button" data-step="1" aria-label="Next point in the film"><span aria-hidden="true">→</span></button>
-          </div>
-          <p class="sr-only" id="film-announcement" role="status"></p>
+  <main id="main-content">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Dubai real estate</p>
+        <h1 id="hero-title">Find your place<br><em>in Dubai.</em></h1>
+        <p class="lead">Explore Emaar villas, townhouses and other homes across Dubai with SISU Real Estate.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#properties">Explore properties <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#about">Watch the SISU film <span aria-hidden="true">↘</span></a>
         </div>
       </div>
+      <figure class="hero-photo">
+        <img src="assets/rivana.jpg" alt="Modern villas by the water at Rivana, The Valley" fetchpriority="high">
+        <figcaption>
+          <a href="https://www.sisudubai.com/listings-details?recordId=rec0Npawws1AoebRq">Rivana, The Valley <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
     </section>
 
-    <section class="community-section" id="communities" aria-labelledby="community-heading">
-      <div class="content-width">
+    <section id="properties" class="properties" aria-labelledby="properties-title">
+      <div class="wrap">
         <div class="section-heading">
-          <h2 id="community-heading">Explore Dubai<br><em>by community.</em></h2>
-          <p>Start with the neighbourhood. Compare the surroundings and decide what you’d like to see on a viewing.</p>
+          <h2 id="properties-title">Featured properties</h2>
+          <a class="text-link" href="https://www.sisudubai.com/listings">View all listings <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="community-card">
-          <figure class="community-photo" role="img" aria-label="AI-generated illustration of a Dubai-style villa, unrelated to the selected community">
-            <figcaption>AI-generated illustration</figcaption>
-          </figure>
-          <div class="community-copy">
-            <p class="eyebrow">Community explorer demo</p>
-            <label for="community-select">Choose a neighbourhood</label>
-            <div class="select-wrap">
-              <select id="community-select">
-                <option value="ranches">Arabian Ranches</option>
-                <option value="hills">Dubai Hills Estate</option>
-                <option value="springs">The Springs</option>
-              </select>
+        <div class="property-grid">
+          <article class="property">
+            <a class="property-image" href="https://www.sisudubai.com/listings-details?recordId=rec0Npawws1AoebRq" aria-label="View the Rivana villa">
+              <img src="assets/rivana.jpg" alt="Rivana villas from across the water" loading="lazy">
+            </a>
+            <div class="property-copy">
+              <p class="location">The Valley</p>
+              <h3><a href="https://www.sisudubai.com/listings-details?recordId=rec0Npawws1AoebRq">Rivana villa <span aria-hidden="true">↗</span></a></h3>
+              <p class="property-facts">4 beds <span>·</span> 5 baths <span>·</span> 3,306 sq ft</p>
+              <p class="price">AED 4,100,000</p>
             </div>
-            <div class="community-result" aria-live="polite" aria-atomic="true">
-              <h3 id="community-name">Arabian Ranches</h3>
-              <p id="community-description">Start with villa layouts, outdoor space and access to the places you visit every week.</p>
-              <p class="community-prompt" id="community-prompt">On a viewing, compare garden orientation, privacy and road access.</p>
+          </article>
+          <article class="property">
+            <a class="property-image" href="https://www.sisudubai.com/listings-details?recordId=rec6xoZTDTDoJc3JR" aria-label="View the Club Villa">
+              <img src="assets/club-villa.jpg" alt="Bedroom in the Club Villa at Dubai Hills Estate" loading="lazy">
+            </a>
+            <div class="property-copy">
+              <p class="location">Dubai Hills Estate</p>
+              <h3><a href="https://www.sisudubai.com/listings-details?recordId=rec6xoZTDTDoJc3JR">Club Villa <span aria-hidden="true">↗</span></a></h3>
+              <p class="property-facts">4 beds <span>·</span> 4 baths <span>·</span> 2,855 sq ft</p>
+              <p class="price">AED 10,600,000</p>
             </div>
-            <button class="button button-dark" type="button" id="show-inquiry">Preview an enquiry <span aria-hidden="true">→</span></button>
-          </div>
+          </article>
+          <article class="property">
+            <a class="property-image" href="https://www.sisudubai.com/listings-details?recordId=rec1Sz9qwdV3yJ4LY" aria-label="View the Address Harbour Point apartment">
+              <img src="assets/creek.jpg" alt="Bedroom at Address Harbour Point Tower 1" loading="lazy">
+            </a>
+            <div class="property-copy">
+              <p class="location">Dubai Creek Harbour</p>
+              <h3><a href="https://www.sisudubai.com/listings-details?recordId=rec1Sz9qwdV3yJ4LY">Address Harbour Point <span aria-hidden="true">↗</span></a></h3>
+              <p class="property-facts">3 beds <span>·</span> 3 baths <span>·</span> 1,426 sq ft</p>
+              <p class="price">AED 4,999,999</p>
+            </div>
+          </article>
         </div>
+        <p class="listing-note">Follow each listing to SISU for current pricing and availability.</p>
       </div>
     </section>
 
-    <section class="next-section" aria-labelledby="next-heading">
-      <div class="content-width next-inner">
-        <div>
-          <p class="eyebrow">Private client preview</p>
-          <h2 id="next-heading">Review the proposal.</h2>
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="wrap about-inner">
+        <div class="about-copy">
+          <p class="eyebrow">Meet SISU</p>
+          <h2 id="about-title">Choose SISU.<br><em>Choose resilience.</em></h2>
+          <p class="lead">Talk to the SISU team about your plans, the Dubai communities you’re considering and the homes you’d like to view.</p>
+          <a class="button button-dark" href="https://www.sisudubai.com/contact-us">Speak with SISU <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="next-links">
-          <a href="proposal.html">Project proposal in English <span aria-hidden="true">→</span></a>
-          <a href="proposal-ar.html"><span lang="ar" dir="rtl">مقترح المشروع بالعربية</span> <span aria-hidden="true">→</span></a>
-          <a href="samples.html">Creative samples <span aria-hidden="true">→</span></a>
-        </div>
+        <figure class="film">
+          <video controls playsinline preload="none" poster="assets/sisu-video-poster.jpg" width="1080" height="1920" aria-label="SISU Real Estate company film">
+            <source src="assets/sisu-homepage.mp4" type="video/mp4">
+            <a href="https://www.sisudubai.com/">Watch the film on the SISU homepage</a>
+          </video>
+          <figcaption>SISU Real Estate company film</figcaption>
+        </figure>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="content-width footer-inner">
-      <a class="wordmark" href="index.html" aria-label="SISU Real Estate Dubai home">
-        <span>SISU</span>
-        <small>REAL ESTATE · DUBAI</small>
-      </a>
-      <p>Website concept for review. The visuals do not represent an active listing.</p>
+    <div class="wrap footer-inner">
+      <div>
+        <p>SISU Real Estate · Dubai, UAE</p>
+        <p class="preview-label">Landing page preview</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="https://www.sisudubai.com/">Official website</a>
+        <a href="https://www.instagram.com/sisudubai/?hl=en">Instagram</a>
+        <a href="https://www.sisudubai.com/contact-us">Contact</a>
+      </nav>
+      <nav class="preview-links" aria-label="Project preview materials">
+        <a href="https://nabilnet-org.github.io/sisu-client-preview/proposal.html">English proposal</a>
+        <a href="https://nabilnet-org.github.io/sisu-client-preview/proposal-ar.html" lang="ar" dir="rtl">المقترح بالعربية</a>
+        <a href="https://nabilnet-org.github.io/sisu-client-preview/samples.html">Creative samples</a>
+      </nav>
     </div>
   </footer>
-
-  <dialog class="inquiry-dialog" aria-labelledby="inquiry-heading">
-    <div class="dialog-header">
-      <p class="eyebrow">Enquiry demo</p>
-      <form method="dialog"><button class="dialog-close" aria-label="Close enquiry preview" autofocus>×</button></form>
-    </div>
-    <h2 id="inquiry-heading">Your enquiry preview</h2>
-    <p class="dialog-example" id="inquiry-message"></p>
-    <p class="dialog-note">This prototype has no submission or contact fields.</p>
-  </dialog>
 </body>
 </html>
