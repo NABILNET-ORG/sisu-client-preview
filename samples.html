@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#f8f5ed">
-  <meta name="description" content="Five sample video formats for SISU Real Estate Dubai, with English and Arabic captions.">
+  <meta name="description" content="AI video tests for SISU Real Estate Dubai, with English and Arabic captions.">
   <title>Sample videos | SISU Real Estate Dubai</title>
   <style>
     :root {
@@ -113,7 +113,7 @@
     }
     .gallery {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: clamp(0.85rem, 1.6vw, 1.35rem);
       margin-bottom: clamp(2rem, 5vw, 4.5rem);
     }
@@ -167,38 +167,6 @@
       margin: 0.65rem 0 1rem;
       font-size: 0.93rem;
     }
-    .caption-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-      border-top: 1px solid var(--line);
-      padding-top: 0.8rem;
-      font-size: 0.86rem;
-      font-weight: 650;
-    }
-    .caption-row select {
-      min-width: 6.7rem;
-      min-height: 2.5rem;
-      padding: 0.35rem 0.45rem;
-      border: 1px solid #a5afa4;
-      border-radius: 0.35rem;
-      color: var(--ink);
-      background: var(--surface);
-      font: inherit;
-    }
-    .wide {
-      grid-column: 1 / -1;
-      display: grid;
-      grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
-    }
-    .wide .frame {
-      align-self: center;
-      aspect-ratio: 16 / 9;
-    }
-    .wide .body { padding: clamp(1.1rem, 3vw, 2.65rem); }
-    .wide h2 { font-size: clamp(1.95rem, 4vw, 3.85rem); }
     .stills {
       margin-bottom: clamp(2rem, 5vw, 4.5rem);
       border-top: 1px solid var(--line);
@@ -269,6 +237,22 @@
       .gallery { grid-template-columns: minmax(0, 1fr); }
       .site-header .wrap { padding-block: 0.85rem; }
     }
+    .intro p,.disclosure{max-width:82ch}
+    .frame{position:relative;container-type:inline-size;max-height:none}
+    .stage{background:#13251f;color:#fffcf6}
+    video::-webkit-media-controls-fullscreen-button{display:none}
+    .caption{position:absolute;top:70%;left:50%;transform:translate(-50%,-50%);background:#0c1213cc;border-radius:2cqw;padding:.2em .45em;white-space:nowrap;pointer-events:none;font:700 5.83cqw/1.4 "Segoe UI",Arial,sans-serif;width:max-content}
+    .spoken{color:#ffcd70}
+    .controls{display:grid;grid-template-columns:1fr 1.3fr;gap:9px;padding:12px}
+    .controls label{font:600 12px/1.4 Arial,sans-serif;color:#e9cca0;min-width:0}
+    .controls select,.controls button{background:#233b32;color:#fffcf6;font:600 14px Arial,sans-serif;border:1px solid #63796e;border-radius:7px;min-height:40px;cursor:pointer}
+    .controls select{display:block;width:100%;margin-top:4px;padding:0 4px}
+    .controls button{grid-column:1/-1;min-height:34px;background:transparent}
+    .stage:is(:fullscreen,.maximized){position:fixed;inset:0;z-index:20;width:100%;height:100dvh;display:flex;align-items:center;justify-content:center;flex-direction:column;background:#08120f;padding-bottom:env(safe-area-inset-bottom)}
+    .stage:is(:fullscreen,.maximized) .frame{width:min(100vw,calc((100dvh - 146px - env(safe-area-inset-bottom))*.5625))}
+    .stage:is(:fullscreen,.maximized) .controls{width:min(100%,400px)}
+    @media(orientation:landscape) and (max-height:550px){.stage:is(:fullscreen,.maximized){flex-direction:row}.stage:is(:fullscreen,.maximized) .frame{width:56.25dvh}.stage:is(:fullscreen,.maximized) .controls{width:50vw}}
+    @media(min-width:63.01rem){.gallery{max-width:1140px;margin-inline:auto}}
   </style>
 </head>
 <body>
@@ -288,123 +272,58 @@
   <main class="wrap" id="main">
     <div class="intro">
       <h1>Sample videos</h1>
-      <p>Five concepts for explaining how homes, neighbourhoods, and the Dubai market fit real buying decisions. Choose English or Arabic captions on any player.</p>
-      <aside class="disclosure" aria-label="About these samples">Creative prototypes with fictional generated visuals and synthetic voices. All people and properties shown are illustrative.</aside>
+      <p>These test videos show how SISU agents can guide a viewing using AI versions of their likenesses and voices, with their permission. The properties are illustrative. We’ll agree on the final topics and scripts with SISU before production.</p>
+      <aside class="disclosure">To keep testing costs and credit use low, we generated each video at 480p and upscaled it to 1080p. Compare both versions under Resolution without losing your place. English and Arabic captions are optional. We can generate the final films at a higher native resolution agreed with SISU.</aside>
       <a class="jump-link" href="#still-concepts">Jump to the still creative concepts</a>
     </div>
 
     <div class="gallery">
-      <article class="card" data-player="01-community" aria-labelledby="title-community">
-        <div class="frame">
-          <video controls playsinline preload="metadata" poster="media/01-community.jpg" aria-labelledby="title-community">
-            <source src="media/01-community.mp4" type="video/mp4">
-            <track kind="captions" src="media/01-community.en.vtt" srclang="en" label="English">
-            <track kind="captions" src="media/01-community.ar.vtt" srclang="ar" label="العربية">
-            <a href="media/01-community.mp4">Open The layout test video</a>
-          </video>
-        </div>
-        <div class="body">
-          <p class="type">Community guide</p>
-          <h2 id="title-community">The layout test</h2>
-          <p class="description">A practical way to judge how a layout would work for everyday routines.</p>
-          <div class="caption-row">
-            <label for="captions-community">Captions</label>
-            <select id="captions-community" aria-label="Captions for The layout test">
-              <option value="off">Off</option><option value="en">English</option><option value="ar" lang="ar">العربية</option>
-            </select>
+      <article class="card" data-player="omar" aria-labelledby="title-omar">
+        <div class="stage">
+          <div class="frame">
+            <video playsinline controls controlslist="nofullscreen noremoteplayback" disablepictureinpicture preload="none" poster="media/omar.jpg" aria-label="Omar Zein · The second viewing" src="media/omar-1080p.mp4"></video>
+            <div class="caption" hidden></div>
           </div>
+          <div class="controls">
+            <label>Captions<select class="lang"><option value="off">Off</option><option value="en" selected>English</option><option value="ar" lang="ar">العربية</option></select></label>
+            <label>Resolution<select class="quality"><option value="1080p" selected>1080p Upscaled</option><option value="480p">480p Original</option></select></label>
+            <button type="button">Full screen</button>
+          </div>
+          <div role="status"></div>
         </div>
+        <div class="body"><p class="type">Omar Zein · 30 sec</p><h2 id="title-omar">The second viewing</h2><p class="description">See what changes when you visit the same villa at a different time of day.</p></div>
       </article>
-
-      <article class="card" data-player="02-market" aria-labelledby="title-market">
-        <div class="frame">
-          <video controls playsinline preload="none" poster="media/02-market.jpg" aria-labelledby="title-market">
-            <source src="media/02-market.mp4" type="video/mp4">
-            <track kind="captions" src="media/02-market.en.vtt" srclang="en" label="English">
-            <track kind="captions" src="media/02-market.ar.vtt" srclang="ar" label="العربية">
-            <a href="media/02-market.mp4">Open Asking isn't sold video</a>
-          </video>
-        </div>
-        <div class="body">
-          <p class="type">Market explainer</p>
-          <h2 id="title-market">Asking isn't sold</h2>
-          <p class="description">Why an asking price tells you something different from a completed transaction.</p>
-          <div class="caption-row">
-            <label for="captions-market">Captions</label>
-            <select id="captions-market" aria-label="Captions for Asking isn't sold">
-              <option value="off">Off</option><option value="en">English</option><option value="ar" lang="ar">العربية</option>
-            </select>
+      <article class="card" data-player="racha" aria-labelledby="title-racha">
+        <div class="stage">
+          <div class="frame">
+            <video playsinline controls controlslist="nofullscreen noremoteplayback" disablepictureinpicture preload="none" poster="media/racha.jpg" aria-label="Racha Al Banna · Inside the villa" src="media/racha-1080p.mp4"></video>
+            <div class="caption" hidden></div>
           </div>
+          <div class="controls">
+            <label>Captions<select class="lang"><option value="off">Off</option><option value="en" selected>English</option><option value="ar" lang="ar">العربية</option></select></label>
+            <label>Resolution<select class="quality"><option value="1080p" selected>1080p Upscaled</option><option value="480p">480p Original</option></select></label>
+            <button type="button">Full screen</button>
+          </div>
+          <div role="status"></div>
         </div>
+        <div class="body"><p class="type">Racha Al Banna · 30 sec</p><h2 id="title-racha">Inside the villa</h2><p class="description">Follow the route from the kitchen to the garden and notice what guests can see.</p></div>
       </article>
-
-      <article class="card" data-player="03-two-agents" aria-labelledby="title-agents">
-        <div class="frame">
-          <video controls playsinline preload="none" poster="media/03-two-agents.jpg" aria-labelledby="title-agents">
-            <source src="media/03-two-agents.mp4" type="video/mp4">
-            <track kind="captions" src="media/03-two-agents.en.vtt" srclang="en" label="English">
-            <track kind="captions" src="media/03-two-agents.ar.vtt" srclang="ar" label="العربية">
-            <a href="media/03-two-agents.mp4">Open Garden or location? video</a>
-          </video>
-        </div>
-        <div class="body">
-          <p class="type">Two-agent discussion</p>
-          <h2 id="title-agents">Garden or location?</h2>
-          <p class="description">Two points of view on balancing outdoor space with the places you need to reach.</p>
-          <div class="caption-row">
-            <label for="captions-agents">Captions</label>
-            <select id="captions-agents" aria-label="Captions for Garden or location?">
-              <option value="off">Off</option><option value="en">English</option><option value="ar" lang="ar">العربية</option>
-            </select>
+      <article class="card" data-player="houssam" aria-labelledby="title-houssam">
+        <div class="stage">
+          <div class="frame">
+            <video playsinline controls controlslist="nofullscreen noremoteplayback" disablepictureinpicture preload="none" poster="media/houssam.jpg" aria-label="Houssam Naaman · The walk to the metro" src="media/houssam-1080p.mp4"></video>
+            <div class="caption" hidden></div>
           </div>
-        </div>
-      </article>
-
-      <article class="card" data-player="04-checklist" aria-labelledby="title-checklist">
-        <div class="frame">
-          <video controls playsinline preload="none" poster="media/04-checklist.jpg" aria-labelledby="title-checklist">
-            <source src="media/04-checklist.mp4" type="video/mp4">
-            <track kind="captions" src="media/04-checklist.en.vtt" srclang="en" label="English">
-            <track kind="captions" src="media/04-checklist.ar.vtt" srclang="ar" label="العربية">
-            <a href="media/04-checklist.mp4">Open Before the second viewing video</a>
-          </video>
-        </div>
-        <div class="body">
-          <p class="type">Buyer checklist</p>
-          <h2 id="title-checklist">Before the second viewing</h2>
-          <p class="description">What to look at more closely when a home has made your shortlist.</p>
-          <div class="caption-row">
-            <label for="captions-checklist">Captions</label>
-            <select id="captions-checklist" aria-label="Captions for Before the second viewing">
-              <option value="off">Off</option><option value="en">English</option><option value="ar" lang="ar">العربية</option>
-            </select>
+          <div class="controls">
+            <label>Captions<select class="lang"><option value="off">Off</option><option value="en" selected>English</option><option value="ar" lang="ar">العربية</option></select></label>
+            <label>Resolution<select class="quality"><option value="1080p" selected>1080p Upscaled</option><option value="480p">480p Original</option></select></label>
+            <button type="button">Full screen</button>
           </div>
+          <div role="status"></div>
         </div>
-      </article>
-
-      <article class="card wide" data-player="05-podcast" aria-labelledby="title-podcast">
-        <div class="frame">
-          <video controls playsinline preload="none" poster="media/05-podcast.jpg" aria-labelledby="title-podcast">
-            <source src="media/05-podcast.mp4" type="video/mp4">
-            <track kind="captions" src="media/05-podcast.en.vtt" srclang="en" label="English">
-            <track kind="captions" src="media/05-podcast.ar.vtt" srclang="ar" label="العربية">
-            <a href="media/05-podcast.mp4">Open Would you buy for space or for the week? video</a>
-          </video>
-        </div>
-        <div class="body">
-          <p class="type">Podcast excerpt</p>
-          <h2 id="title-podcast">Would you buy for space or for the week?</h2>
-          <p class="description">A conversation about choosing a home around the week you actually live.</p>
-          <div class="caption-row">
-            <label for="captions-podcast">Captions</label>
-            <select id="captions-podcast" aria-label="Captions for Would you buy for space or for the week?">
-              <option value="off">Off</option><option value="en">English</option><option value="ar" lang="ar">العربية</option>
-            </select>
-          </div>
-        </div>
+        <div class="body"><p class="type">Houssam Naaman · 30 sec</p><h2 id="title-houssam">The walk to the metro</h2><p class="description">Check the building exit and street crossings before you trust the view from upstairs.</p></div>
       </article>
     </div>
-
     <section class="stills" id="still-concepts" aria-labelledby="still-heading">
       <h2 id="still-heading">Still creative concepts</h2>
       <p class="description">An organic post and a paid placement mockup for review. Both use generated property imagery.</p>
@@ -438,38 +357,7 @@
     </div>
   </footer>
 
-  <script src="media/captions.js"></script>
-  <script>
-    for (const card of document.querySelectorAll("[data-player]")) {
-      const video = card.querySelector("video");
-      const select = card.querySelector("select");
-      const offlineCues = window.SISU_CAPTIONS?.[card.dataset.player];
-
-      if (location.protocol === "file:" && offlineCues && typeof VTTCue === "function") {
-        for (const label of [{ language: "en", name: "English" }, { language: "ar", name: "العربية" }]) {
-          const cues = offlineCues[label.language];
-          if (!Array.isArray(cues)) continue;
-
-          video.querySelector(`track[srclang="${label.language}"]`)?.remove();
-          const track = video.addTextTrack("captions", label.name, label.language);
-
-          for (const [start, end, line] of cues) {
-            track.addCue(new VTTCue(start, end, line));
-          }
-        }
-      }
-
-      select.addEventListener("change", () => {
-        for (const track of video.textTracks) {
-          track.mode = select.value === track.language ? "showing" : "disabled";
-        }
-      });
-
-      video.textTracks.addEventListener("change", () => {
-        const active = Array.from(video.textTracks).find(track => track.mode === "showing");
-        select.value = active?.language ?? "off";
-      });
-    }
-  </script>
+  <script src="media/film-data.js"></script>
+  <script src="media/players.js"></script>
 </body>
 </html>
