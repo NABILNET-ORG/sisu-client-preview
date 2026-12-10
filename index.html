@@ -4,43 +4,55 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>SISU Real Estate | Find your place in Dubai</title>
+  <meta name="theme-color" content="#231b17">
+  <title>SISU Real Estate | Dubai living, in closer view</title>
   <link rel="icon" href="assets/sisu-logo.png">
+  <link rel="preload" href="assets/sisu-villa-scroll-poster.jpg" as="image">
   <link rel="stylesheet" href="styles.css">
+  <script src="villa-scroll.js" defer></script>
 </head>
 <body id="top">
-  <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="SISU Real Estate home">
-        <img src="assets/sisu-logo.png" width="532" height="446" alt="SISU Real Estate">
-      </a>
-      <nav aria-label="Main navigation">
-        <a href="#properties">Properties</a>
-        <a href="https://www.sisudubai.com/communities">Communities</a>
-        <a href="#about">About SISU</a>
-      </nav>
-      <a class="button button-outline header-contact" href="https://www.sisudubai.com/contact-us">Contact SISU <span aria-hidden="true">↗</span></a>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Dubai real estate</p>
-        <h1 id="hero-title">Find your place<br><em>in Dubai.</em></h1>
-        <p class="lead">Explore Emaar villas, townhouses and other homes across Dubai with SISU Real Estate.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#properties">Explore properties <span aria-hidden="true">↓</span></a>
-          <a class="text-link" href="#about">Watch the SISU film <span aria-hidden="true">↘</span></a>
+  <a class="skip-link" href="#properties">Skip villa walkthrough</a>
+  <main>
+    <section class="villa-track" aria-labelledby="hero-title">
+      <div class="villa-stage">
+        <div class="villa-visual" aria-hidden="true">
+          <video class="villa-video" data-src="assets/sisu-villa-scroll.mp4" poster="assets/sisu-villa-scroll-poster.jpg" preload="auto" muted playsinline></video>
+        </div>
+        <header class="villa-header wrap">
+          <a class="brand" href="#top" aria-label="SISU Real Estate home">
+            <img src="assets/sisu-logo.png" width="532" height="446" alt="SISU Real Estate">
+          </a>
+          <nav aria-label="Main navigation">
+            <a href="#properties">Properties</a>
+            <a href="https://www.sisudubai.com/communities">Communities</a>
+            <a href="#about">About SISU</a>
+          </nav>
+          <a class="button button-glass" href="https://nabilnet-org.github.io/sisu-client-preview/proposal.html">View proposal <span aria-hidden="true">↗</span></a>
+        </header>
+        <div class="villa-content wrap">
+          <div class="villa-intro">
+            <p class="eyebrow">Villas &amp; townhouses in Dubai</p>
+            <h1 id="hero-title">Dubai living,<br><em>in closer view.</em></h1>
+            <p class="villa-summary">Step inside a villa concept, then explore real homes with SISU.</p>
+            <a class="button button-ivory" href="#properties">Explore properties <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="villa-footer wrap">
+          <div class="villa-ui" role="group" aria-label="Villa walkthrough" hidden>
+            <p class="villa-instruction">Scroll to explore <span aria-hidden="true">↓</span></p>
+            <div class="villa-progress" aria-hidden="true"><span></span></div>
+            <div class="villa-chapters">
+              <button type="button" data-time="0" aria-current="true">Interior</button>
+              <button type="button" data-time="0.62">Terrace</button>
+              <button type="button" data-time="1">Garden</button>
+            </div>
+          </div>
+          <button class="button button-glass villa-start" type="button" hidden>Start villa walkthrough <span aria-hidden="true">→</span></button>
+          <p class="villa-status" role="status" hidden></p>
+          <p class="villa-caption">AI-generated villa concept · Fictional property</p>
         </div>
       </div>
-      <figure class="hero-photo">
-        <img src="assets/rivana.jpg" alt="Modern villas by the water at Rivana, The Valley" fetchpriority="high">
-        <figcaption>
-          <a href="https://www.sisudubai.com/listings-details?recordId=rec0Npawws1AoebRq">Rivana, The Valley <span aria-hidden="true">↗</span></a>
-        </figcaption>
-      </figure>
     </section>
 
     <section id="properties" class="properties" aria-labelledby="properties-title">
@@ -105,6 +117,20 @@
         </figure>
       </div>
     </section>
+
+    <section class="proposal-callout" aria-labelledby="proposal-title">
+      <div class="wrap proposal-inner">
+        <div>
+          <p class="eyebrow">SISU client preview</p>
+          <h2 id="proposal-title">See the proposal.</h2>
+        </div>
+        <div class="proposal-actions">
+          <a class="button button-dark" href="https://nabilnet-org.github.io/sisu-client-preview/proposal.html">View proposal <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://nabilnet-org.github.io/sisu-client-preview/proposal-ar.html"><span lang="ar" dir="rtl">المقترح بالعربية</span> <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://nabilnet-org.github.io/sisu-client-preview/samples.html">Creative samples <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -117,11 +143,6 @@
         <a href="https://www.sisudubai.com/">Official website</a>
         <a href="https://www.instagram.com/sisudubai/?hl=en">Instagram</a>
         <a href="https://www.sisudubai.com/contact-us">Contact</a>
-      </nav>
-      <nav class="preview-links" aria-label="Project preview materials">
-        <a href="https://nabilnet-org.github.io/sisu-client-preview/proposal.html">English proposal</a>
-        <a href="https://nabilnet-org.github.io/sisu-client-preview/proposal-ar.html" lang="ar" dir="rtl">المقترح بالعربية</a>
-        <a href="https://nabilnet-org.github.io/sisu-client-preview/samples.html">Creative samples</a>
       </nav>
     </div>
   </footer>
