@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اختبار المعاينة · مقترح حملة سيسو</title>
+<style>
+:root{--paper:#f8f5ed;--forest:#172c25;--coral:#a94434;--muted:#52605a;--line:#cec9bb;--light:#f0eee2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--forest);font:400 1rem/1.55 "Instrument Sans","Arial",sans-serif}
+[dir=rtl] body{font-family:"Kantumruy Pro","Tahoma","Arial",sans-serif}
+a{color:inherit;text-underline-offset:.25em}a:focus-visible{outline:2px solid var(--coral);outline-offset:5px}
+.wrapper{width:min(100% - 48px,1120px);margin:auto}.site-nav{border-bottom:1px solid var(--line)}
+nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:1rem}.wordmark{font-weight:800;text-decoration:none;letter-spacing:.16em}
+nav ul{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem 1.25rem;list-style:none;padding:0;margin:0}
+nav ul a{text-decoration:none;font-size:.875rem}nav ul a:hover{text-decoration:underline}
+.lang{padding:.35rem .75rem;border:1px solid var(--line);border-radius:5rem}
+h1,h2,h3,p,dd,dl,ol{margin:0}h1,h2{font-family:"Instrument Serif","Georgia",serif;font-weight:400;line-height:1.05}
+[dir=rtl] h1,[dir=rtl] h2{font-family:"Tahoma","Arial",sans-serif;font-weight:700;line-height:1.2}
+h1{font-size:clamp(3.35rem,9vw,8rem);letter-spacing:-.055em}
+h2{font-size:clamp(2.25rem,5.3vw,3.85rem);letter-spacing:-.035em}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] .eyebrow,[dir=rtl] .wordmark{letter-spacing:0}
+[dir=rtl] h1{font-size:clamp(2.8rem,8vw,5.55rem)}
+h3{font-size:1.05rem;line-height:1.3;font-weight:800}.eyebrow{font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--coral)}
+.hero{display:grid;grid-template-columns:1.48fr 1fr;gap:3.5rem;align-items:end;padding:5.75rem 0 4.75rem}
+.hero p:not(.eyebrow){max-width:44ch}.hero .lede{font-size:1.2rem;margin:1.2rem 0}.hero h1{margin-top:1rem}
+.hero .recipient{color:var(--muted);font-size:.875rem}
+.action{display:inline-flex;width:fit-content;padding:.85rem 1.2rem;border:1px solid var(--forest);border-radius:4rem;text-decoration:none;font-weight:700}
+.action.primary{background:var(--forest);color:var(--paper)}.action.primary:hover{background:var(--coral);border-color:var(--coral)}
+.action:hover{background:var(--light)}.actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.6rem}
+.budget{border:1px solid var(--line);border-radius:1.25rem;padding:1.75rem;background:var(--light)}
+.amount{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.1;font-weight:750;letter-spacing:-.07em;margin:.35rem 0 1.05rem}
+.budget dl div{display:flex;justify-content:space-between;gap:1.25rem;border-top:1px solid var(--line);padding:.65rem 0}.budget dd{font-weight:750;white-space:nowrap}
+.budget p:last-child{font-size:.87rem;color:var(--muted);margin-top:.6rem}
+section{padding:3.3rem 0;border-top:1px solid var(--line)}section h2{margin-bottom:1.1rem}.intro{max-width:70ch;color:var(--muted);margin-bottom:1.45rem}
+.prototypes{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.9rem}
+.prototypes li{border-top:2px solid var(--forest);padding-top:.9rem}.prototypes b{display:block;margin-top:.6rem}.prototypes li p{margin-top:.4rem}
+.grid3,.grid2{display:grid;gap:1rem}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{padding:1.25rem;border:1px solid var(--line);border-radius:.85rem}.card p,.card ul{margin-top:.65rem}.card ul{margin-bottom:0;padding-inline-start:1rem}
+.card li+li{margin-top:.45rem}.gate{display:block;color:var(--coral);font-weight:750;margin-top:.8rem}
+.dark{background:var(--forest);color:var(--paper);padding:3.3rem 0}.dark .eyebrow{color:#efa899}.dark p:not(.eyebrow){color:#edeee1}.dark .card{border-color:#6d7d6d}
+.milestones .card .eyebrow{margin:0 0 .5rem}.fine{font-size:.87rem;color:var(--muted);margin-top:1.15rem}
+.foot{padding:1.3rem 0 2rem;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:1.65rem;padding:3.2rem 0}.budget{max-width:32rem}.prototypes{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.wrapper{width:min(100% - 32px,1120px)}nav{padding:.7rem 0;align-items:flex-start;flex-direction:column;gap:.6rem}.grid3,.grid2{grid-template-columns:1fr}.prototypes{grid-template-columns:repeat(2,minmax(0,1fr))}section,.dark{padding:2.35rem 0}
+}
+@media(print){.site-nav,.actions{display:none}.wrapper{width:auto}.hero{padding:0 0 1.25rem}.card,.budget,.prototypes li{break-inside:avoid}.dark{background:white;color:var(--forest)}.dark p:not(.eyebrow){color:var(--forest)}section,.dark{padding:1.2rem 0}}
+.allocation{margin-top:1.6rem;padding-top:1.1rem;border-top:1px solid var(--line)}.allocation table{border-collapse:collapse;margin-top:.7rem;width:100%;font-size:.92rem}.allocation th,.allocation td{padding:.55rem .4rem;border-bottom:1px solid var(--line);text-align:start}.allocation td{white-space:nowrap}.allocation tfoot{font-weight:750}@media(print){.allocation{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="site-nav"><nav class="wrapper" aria-label="ملفات العرض">
+<a class="wordmark" href="index.html" lang="en">SISU</a>
+<ul><li><a href="index.html">عرض الصفحة التفاعلية</a></li><li><a href="samples.html">نماذج الفيديو</a></li><li><a class="lang" href="proposal.html" lang="en">English</a></li></ul>
+</nav></header>
+<main>
+<header class="hero wrapper">
+<div><p class="eyebrow">سيسو العقارية دبي · مقترح لثلاثة أشهر</p>
+<h1>اختبار المعاينة</h1>
+<p class="lede">سلسلة تساعد المشترين والبائعين على اتخاذ قرارات عقارية أوضح، وتمنحهم سببًا عمليًا لبدء الحديث مع سيسو.</p>
+<p class="recipient">إعداد <bdi>nabilnet.ai</bdi> لعمر زين، العضو المنتدب.</p>
+<div class="actions"><a class="action primary" href="samples.html">شاهد النماذج الخمسة</a><a class="action" href="index.html">افتح عرض الصفحة</a></div>
+</div>
+<aside class="budget" aria-label="السقف الأولي للميزانية التجريبية">
+<p class="eyebrow">السقف الأولي للتجربة</p><p class="amount">٥٬٠٠٠ درهم</p>
+<dl><div><dt>إنتاج بالذكاء الاصطناعي</dt><dd>٣٬٠٠٠ درهم</dd></div><div><dt>إعلانات أو ترويج مدفوع</dt><dd>٢٬٠٠٠ درهم</dd></div></dl>
+<p>نتعامل مع المبلغ كسقف إجمالي للتجربة إلى أن يؤكد عمر الفترة التي يغطيها. تسبق المراجعة والموافقة أي إنفاق.</p>
+</aside>
+</header>
+<section><div class="wrapper">
+<h2>خمسة نماذج للمراجعة</h2>
+<p class="intro">يبدأ كل نموذج بسؤال ويقدّم معلومة واحدة مفيدة وخطوة تالية. تظهر في النماذج شخصيات اصطناعية ومشاهد عقارية توضيحية. لا يظهر فيها وكلاء سيسو الحقيقيون أو أصواتهم المستنسخة أو عقارات معروضة فعليًا.</p>
+<ol class="prototypes">
+<li><span class="eyebrow">٠١ · موجز المجتمع السكني</span><b>اختبار توزيع المساحات</b><p>كيف يخدم المخطط منزلًا تعيش فيه عائلة كثيرة الحركة؟</p></li>
+<li><span class="eyebrow">٠٢ · دقيقة عن السوق</span><b>السعر المطلوب ليس سعر البيع</b><p>تعرّف على الفرق بين سعر الإعلان وسعر الصفقة المسجّلة.</p></li>
+<li><span class="eyebrow">٠٣ · رأيان من وكيلين</span><b>الحديقة أم الموقع؟</b><p>قارِن وجهتَي نظر مفيدتين لنفس احتياج المشتري.</p></li>
+<li><span class="eyebrow">٠٤ · قائمة المشتري</span><b>قبل المعاينة الثانية</b><p>أسئلة عملية يعود بها المشتري إلى العقار.</p></li>
+<li><span class="eyebrow">٠٥ · تشويق لبودكاست</span><b>هل تشتري للمساحة أم لتفاصيل أسبوعك؟</b><p>ابدأ نقاشًا أطول من مفاضلة حقيقية يواجهها المشتري.</p></li>
+</ol>
+<p class="fine">اقترح نبيل حساب <a href="https://www.instagram.com/heyserhant/" rel="noreferrer"><bdi>@heyserhant</bdi></a> كمرجع ذوقي لطريقة التقديم. أمكن التحقق من الحساب، ولم تتوفر منشوراته الفردية عند الفحص. أفكار سيسو الخمس ومعالجتها من إعدادنا.</p>
+</div></section>
+<section class="dark"><div class="wrapper">
+<p class="eyebrow">طريقة عمل قابلة للتكرار</p><h2>اختبار مفيد في كل حلقة</h2>
+<div class="grid3">
+<article class="card"><h3>اعرض قرارًا</h3><p>ابدأ بسؤال واضح. استخدم مواد العقار المعتمدة أو مصدرًا مؤرخًا عند ذكر معلومات السوق أو الإعلان. قدّم للمشاهد حلقة تالية ذات صلة أو خطوة عملية.</p></article>
+<article class="card"><h3>كرّر العملية مع الفريق</h3><p>اعتمد خطوات واضحة لتحديد فكرة الحلقة والتحقق والموافقة لكل وكيل. الهدف الأسبوعي ستة فيديوهات للوكلاء من الاثنين إلى السبت مع فيديو إضافي أو اثنين في الأيام نفسها، حين تسمح الموافقات والتكاليف بذلك. ويمكن إضافة حوار أو اثنين خلال كل شهر نشط.</p></article>
+<article class="card"><h3>اختبر الترجمة والاستفسارات</h3><p>اختبر اختيار الترجمة الإنجليزية أو العربية أو إيقافها في كل موضع نشر معتمد. الصوت بالإنجليزية مع مسارات ترجمة راجعها مختص. تحقّق من استقبال المكالمات ورسائل واتساب والنماذج والرسائل الخاصة قبل الإطلاق.</p></article>
+</div>
+</div></section>
+<section class="milestones"><div class="wrapper"><h2>ثلاثة أشهر وثلاث نقاط قرار</h2>
+<div class="grid3">
+<article class="card"><p class="eyebrow">الشهر الأول</p><h3>اختبر الصيغة</h3><p>راجع النماذج وحدد الوكلاء والمجتمعات وتحقّق من الحقوق والترجمة. وثّق الوضع الحالي للاستفسارات واختبر مسارات التواصل الأربعة ببيانات وهمية.</p><span class="gate">نتقدّم عند اعتماد النماذج والأذونات وتحديد المسؤولين عن الاستفسارات. يتوقف الإطلاق إذا بقيت هذه الخطوات ناقصة.</span></article>
+<article class="card"><p class="eyebrow">الشهر الثاني</p><h3>ثبّت إيقاع النشر</h3><p>ابدأ بدفعة صغيرة معتمدة. راقب المشاهدة والاستفسارات ووقت الإنتاج وتكلفة الذكاء الاصطناعي. اختر موضع نشر واحدًا للاختبار المدفوع الأول إذا دعمت البيانات ذلك.</p><span class="gate">نتجه إلى الترويج المدفوع بعد اعتماد المادة وآلية الإسناد وفريق المتابعة والإنفاق.</span></article>
+<article class="card"><p class="eyebrow">الشهر الثالث</p><h3>قيّم القيمة</h3><p>راجع الاستفسارات المؤهلة والمعاينات المحجوزة والمنفّذة وتكلفة الاستفسار المؤهل المدفوع حيث يمكن قياسها وتكلفة الإنتاج. وثّق الاستفسارات التي تعذّر إسنادها إلى مصدر.</p><span class="gate">يقرر عمر الاستمرار أو التعديل أو الإيقاف. أي زيادة تعتمد على عمل موثّق وتقدّم وقيمة مثبتة.</span></article>
+</div>
+<p class="fine">يبقى سقف إنتاج الذكاء الاصطناعي منفصلًا عن سقف الترويج المدفوع. المبالغ المتبقية لا تُصرف. تُعتمد كل دفعة قبل الالتزام، وتُسجل الالتزامات والمصاريف الفعلية ضمن سقفها.</p>
+<div class="allocation"><h3>توزيع مقترح ضمن السقف الأولي</h3><table><thead><tr><th scope="col">المرحلة</th><th scope="col">إنتاج الذكاء الاصطناعي</th><th scope="col">الإعلانات أو تعزيز المنشورات</th></tr></thead><tbody><tr><th scope="row">الشهر الأول · التحقق</th><td>800</td><td>0</td></tr><tr><th scope="row">الشهر الثاني · الدفعة الأولى</th><td>1,200</td><td>750</td></tr><tr><th scope="row">الشهر الثالث · التحسين</th><td>1,000</td><td>1,250</td></tr></tbody><tfoot><tr><th scope="row">الإجمالي</th><td>3,000</td><td>2,000</td></tr></tfoot></table><p class="fine">هذه سقوف إنفاق مقترحة للمراجعة، بالدرهم الإماراتي. يبقى الإنفاق الإعلاني في الشهر الأول صفراً خلال اختبار المواد ومسارات الاستفسار. وتبقى المبالغ التي لم تُصرف دون استخدام ما لم توافق SISU على توزيع جديد.</p></div>
+</div></section>
+<section><div class="wrapper"><h2>ما نحتاجه من سيسو</h2>
+<div class="grid2">
+<article class="card"><h3>تسجيلات الوكلاء والأذونات</h3><ul><li>تسجيلات فيديو وصوت أصلية ومعتمدة من كل وكيل مشارك وفق إرشادات تسجيل محددة.</li><li>إذن مكتوب يحدد الوجه والصوت المسموح بتوليدهما ومراجعة العينات والمورّدين المعتمدين والمدة وحفظ البيانات وسحب الموافقة. الحصول على موافقتين منفصلتين للاستخدام العضوي والمدفوع قبل النشر.</li><li>تسمية مسؤول عن اعتماد النصوص وتمثيل الوكيل والترجمة والنسخة النهائية. تُسلّم التسجيلات الأصلية عبر قناة آمنة.</li></ul></article>
+<article class="card"><h3>المواد والحسابات والاستفسارات</h3><ul><li>دليل الهوية ولقطات مرخّصة ومعلومات عقارية معتمدة وأذونات القنوات المعنية. تسمية المسؤولين عن الموافقة على الإعلانات والنشر.</li><li>نبدأ بشرح نظام إدارة علاقات العملاء الحالي ومسار معالجة الاستفسارات. نستخدم سجلات وهمية لاختبار الإحالة وإسناد المصدر. إذا أفادت صلاحية محدودة لاحقًا، نتفق على غرضها ودورها ومدتها ونكتفي بأقل صلاحية لازمة للقراءة فقط.</li><li>تأكيد المورّدين المعتمدين وشروط الخصوصية والاحتفاظ وأذونات المتابعة قبل إرسال التسجيلات أو بيانات العملاء. لا نحتاج بيانات الدخول للمراجعة.</li></ul></article>
+</div>
+</div></section>
+<section><div class="wrapper"><h2>أسئلة لعمر</h2>
+<div class="grid2">
+<article class="card"><h3>المحتوى والنشر</h3><ul><li>من هم الوكلاء الستة وما المجتمعات التي سيمثلونها؟ لأي مشترين أو بائعين نعطي الأولوية في كل مسار؟</li><li>ما الحسابات الرسمية، ومن يملكها ومن يعتمد النشر والترويج المدفوع؟</li><li>هل يمكنك مشاركة رابطين أو ثلاثة لمنشورات من حساب <bdi>@heyserhant</bdi> وتوضيح ما أعجبك فيها؟ ما وتيرة النشر والحلقات الطويلة التي يستطيع الفريق اعتمادها باستمرار؟</li></ul></article>
+<article class="card"><h3>الميزانية ومتابعة الاستفسارات</h3><ul><li>هل مبلغ ٥٬٠٠٠ درهم سقف الأشهر الثلاثة مجتمعة؟ هذا هو افتراضنا إلى أن تؤكد الفترة.</li><li>من يتابع المكالمات وواتساب والنماذج والرسائل الخاصة، وفي أي ساعات، ومن يغطي الغياب؟</li><li>كيف يُسجّل اليوم مصدر الاستفسار المؤهل ووقت الرد والمعاينات؟ من يشرح لنا المسار باستخدام سجلات وهمية ويتفق معنا على مؤشرات النجاح الأولى؟</li></ul></article>
+</div>
+</div></section>
+<section><div class="wrapper"><h2>رسالة مرافقة</h2><div class="card">
+<p>أهلًا عمر، أعددنا «اختبار المعاينة»، وهو مقترح حملة لسيسو يمتدّ لثلاثة أشهر، ويشمل عرضًا لصفحة تفاعلية وخمسة نماذج قصيرة. النماذج للمراجعة الإبداعية وتستخدم شخصيات اصطناعية. نود معرفة الصيغ والمجتمعات التي تفضّل البدء بها، ومن يراجع أذونات الوكلاء وتوزيع الاستفسارات، وما إذا كان سقف ٥٬٠٠٠ درهم يغطي التجربة كاملة. بعدها نراجع سويًا نقطة القرار الأولى قبل أي نشر أو إنفاق.</p>
+</div></div></section>
+</main>
+<footer class="wrapper foot"><span><bdi>nabilnet.ai</bdi> · مراجعة الحملة</span><a href="proposal.html" lang="en">Read in English</a></footer>
+</body>
+</html>

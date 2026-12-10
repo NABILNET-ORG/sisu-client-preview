@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8f5ed">
+  <meta name="description" content="Five sample video formats for SISU Real Estate Dubai, with English and Arabic captions.">
+  <title>Sample videos | SISU Real Estate Dubai</title>
+  <style>
+    :root {
+      --background: #f8f5ed;
+      --surface: #fffcf6;
+      --ink: #172c25;
+      --muted: #52605a;
+      --line: #cec9bb;
+      --accent: #446458;
+      --focus: #a94434;
+      --gutter: clamp(1rem, 5vw, 4.5rem);
+      --content: 80rem;
+      font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--background);
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: inherit; }
+    a:focus-visible, select:focus-visible, video:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+    .wrap {
+      width: min(100% - (2 * var(--gutter)), var(--content));
+      margin-inline: auto;
+    }
+    .site-header { border-bottom: 1px solid var(--line); }
+    .site-header .wrap, .site-footer .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      padding-block: 1rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      width: fit-content;
+      text-decoration: none;
+    }
+    .brand strong {
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.08em;
+    }
+    .brand span {
+      border-left: 1px solid var(--line);
+      padding-left: 0.55rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+    .site-nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.3rem; }
+    .site-nav a, .site-footer a {
+      font-size: 0.9rem;
+      font-weight: 650;
+      text-underline-offset: 0.28em;
+      text-decoration-color: transparent;
+    }
+    .site-nav a:hover, .site-nav a[aria-current="page"], .site-footer a:hover {
+      text-decoration-color: currentColor;
+    }
+    .intro {
+      padding-block: clamp(2.3rem, 6vw, 5rem) clamp(1.8rem, 4vw, 3rem);
+    }
+    .intro h1, .card h2, .stills h2, .still h3 {
+      font-family: "Instrument Serif", Baskerville, "Bitstream Charter", Georgia, serif;
+      font-weight: 400;
+      text-wrap: balance;
+    }
+    .intro h1 {
+      margin: 0;
+      font-size: clamp(3rem, 8vw, 6.5rem);
+      letter-spacing: -0.06em;
+      line-height: 0.9;
+    }
+    .intro p, .description {
+      max-width: 64ch;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.55;
+    }
+    .intro p { margin: 1.25rem 0 0; }
+    .disclosure {
+      display: inline-block;
+      margin-top: 1.1rem;
+      border-left: 2px solid var(--accent);
+      padding: 0.3rem 0 0.3rem 0.8rem;
+      color: var(--ink);
+      font-size: 0.86rem;
+      line-height: 1.5;
+    }
+    .jump-link {
+      display: block;
+      width: fit-content;
+      margin-top: 0.8rem;
+      color: var(--accent);
+      font-size: 0.86rem;
+      font-weight: 750;
+      text-underline-offset: 0.25em;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: clamp(0.85rem, 1.6vw, 1.35rem);
+      margin-bottom: clamp(2rem, 5vw, 4.5rem);
+    }
+    .card {
+      min-width: 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--line);
+      border-radius: 0.75rem;
+      background: var(--surface);
+    }
+    .frame {
+      aspect-ratio: 9 / 16;
+      background: var(--ink);
+    }
+    .frame video {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .frame video:focus-visible { outline-offset: -4px; }
+    .frame video::cue {
+      background-color: rgba(13, 25, 21, 0.92);
+      color: white;
+    }
+    .body {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      padding: clamp(0.85rem, 1.5vw, 1.3rem);
+    }
+    .type {
+      margin: 0 0 0.55rem;
+      color: var(--accent);
+      font-size: 0.72rem;
+      font-weight: 750;
+      letter-spacing: 0.1em;
+      line-height: 1.3;
+      text-transform: uppercase;
+    }
+    .card h2 {
+      margin: 0;
+      font-size: clamp(1.85rem, 2.4vw, 2.55rem);
+      letter-spacing: -0.042em;
+      line-height: 1.02;
+    }
+    .description {
+      flex: 1;
+      margin: 0.65rem 0 1rem;
+      font-size: 0.93rem;
+    }
+    .caption-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      border-top: 1px solid var(--line);
+      padding-top: 0.8rem;
+      font-size: 0.86rem;
+      font-weight: 650;
+    }
+    .caption-row select {
+      min-width: 6.7rem;
+      min-height: 2.5rem;
+      padding: 0.35rem 0.45rem;
+      border: 1px solid #a5afa4;
+      border-radius: 0.35rem;
+      color: var(--ink);
+      background: var(--surface);
+      font: inherit;
+    }
+    .wide {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    }
+    .wide .frame {
+      align-self: center;
+      aspect-ratio: 16 / 9;
+    }
+    .wide .body { padding: clamp(1.1rem, 3vw, 2.65rem); }
+    .wide h2 { font-size: clamp(1.95rem, 4vw, 3.85rem); }
+    .stills {
+      margin-bottom: clamp(2rem, 5vw, 4.5rem);
+      border-top: 1px solid var(--line);
+      padding-top: clamp(1.75rem, 4vw, 3.25rem);
+    }
+    .stills h2 {
+      margin: 0;
+      font-size: clamp(2.15rem, 5vw, 3.8rem);
+      letter-spacing: -0.04em;
+      line-height: 1.05;
+    }
+    .still-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(0.85rem, 1.6vw, 1.35rem);
+      margin-top: 1.2rem;
+    }
+    .still {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
+      align-items: center;
+      border: 1px solid var(--line);
+      border-radius: 0.75rem;
+      background: var(--surface);
+    }
+    .still img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 0.75rem 0 0 0.75rem;
+    }
+    .still-copy { padding: clamp(0.8rem, 2.2vw, 1.8rem); }
+    .still h3 {
+      margin: 0;
+      font-size: clamp(1.4rem, 3vw, 2.5rem);
+      letter-spacing: -0.04em;
+      line-height: 1.03;
+    }
+    .still-copy .description { margin-bottom: 0.85rem; }
+    .still-copy a {
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 750;
+      text-underline-offset: 0.25em;
+    }
+    .site-footer { border-top: 1px solid var(--line); }
+    .site-footer .brand-name { font-size: 0.86rem; color: var(--muted); }
+    .skip-link {
+      position: absolute;
+      z-index: 2;
+      inset: 0.5rem auto auto 0.5rem;
+      transform: translateY(-150%);
+      padding: 0.65rem;
+      background: var(--surface);
+      border-radius: 0.2rem;
+    }
+    .skip-link:focus { transform: none; }
+
+    @media (max-width: 63rem) {
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .frame { max-height: 37rem; }
+    }
+    @media (max-width: 42rem) {
+      .wide { grid-template-columns: minmax(0, 1fr); }
+      .still-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 32rem) {
+      .gallery { grid-template-columns: minmax(0, 1fr); }
+      .site-header .wrap { padding-block: 0.85rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the videos</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><strong>SISU</strong><span>Real Estate Dubai</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Overview</a>
+        <a href="proposal.html">Proposal</a>
+        <a href="proposal-ar.html" lang="ar" dir="rtl">المقترح بالعربية</a>
+        <a href="samples.html" aria-current="page">Sample videos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    <div class="intro">
+      <h1>Sample videos</h1>
+      <p>Five concepts for explaining how homes, neighbourhoods, and the Dubai market fit real buying decisions. Choose English or Arabic captions on any player.</p>
+      <aside class="disclosure" aria-label="About these samples">Creative prototypes with fictional generated visuals and synthetic voices. All people and properties shown are illustrative.</aside>
+      <a class="jump-link" href="#still-concepts">Jump to the still creative concepts</a>
+    </div>
+
+    <div class="gallery">
+      <article class="card" data-player="01-community" aria-labelledby="title-community">
+        <div class="frame">
+          <video controls playsinline preload="metadata" poster="media/01-community.jpg" aria-labelledby="title-community">
+            <source src="media/01-community.mp4" type="video/mp4">
+            <track kind="captions" src="media/01-community.en.vtt" srclang="en" label="English">
+            <track kind="captions" src="media/01-community.ar.vtt" srclang="ar" label="العربية">
+            <a href="media/01-community.mp4">Open The layout test video</a>
+          </video>
+        </div>
+        <div class="body">
+          <p class="type">Community guide</p>
+          <h2 id="title-community">The layout test</h2>
+          <p class="description">A practical way to judge how a layout would work for everyday routines.</p>
+          <div class="caption-row">
+            <label for="captions-community">Captions</label>
+            <select id="captions-community" aria-label="Captions for The layout test">
+              <option value="off">Off</option><option value="en">English</option><option value="ar" lang="ar">العربية</option>
+            </select>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-player="02-market" aria-labelledby="title-market">
+        <div class="frame">
+          <video controls playsinline preload="none" poster="media/02-market.jpg" aria-labelledby="title-market">
+            <source src="media/02-market.mp4" type="video/mp4">
+            <track kind="captions" src="media/02-market.en.vtt" srclang="en" label="English">
+            <track kind="captions" src="media/02-market.ar.vtt" srclang="ar" label="العربية">
+            <a href="media/02-market.mp4">Open Asking isn't sold video</a>
+          </video>
+        </div>
+        <div class="body">
+          <p class="type">Market explainer</p>
+          <h2 id="title-market">Asking isn't sold</h2>
+          <p class="description">Why an asking price tells you something different from a completed transaction.</p>
+          <div class="caption-row">
+            <label for="captions-market">Captions</label>
+            <select id="captions-market" aria-label="Captions for Asking isn't sold">
+              <option value="off">Off</option><option value="en">English</option><option value="ar" lang="ar">العربية</option>
+            </select>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-player="03-two-agents" aria-labelledby="title-agents">
+        <div class="frame">
+          <video controls playsinline preload="none" poster="media/03-two-agents.jpg" aria-labelledby="title-agents">
+            <source src="media/03-two-agents.mp4" type="video/mp4">
+            <track kind="captions" src="media/03-two-agents.en.vtt" srclang="en" label="English">
+            <track kind="captions" src="media/03-two-agents.ar.vtt" srclang="ar" label="العربية">
+            <a href="media/03-two-agents.mp4">Open Garden or location? video</a>
+          </video>
+        </div>
+        <div class="body">
+          <p class="type">Two-agent discussion</p>
+          <h2 id="title-agents">Garden or location?</h2>
+          <p class="description">Two points of view on balancing outdoor space with the places you need to reach.</p>
+          <div class="caption-row">
+            <label for="captions-agents">Captions</label>
+            <select id="captions-agents" aria-label="Captions for Garden or location?">
+              <option value="off">Off</option><option value="en">English</option><option value="ar" lang="ar">العربية</option>
+            </select>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-player="04-checklist" aria-labelledby="title-checklist">
+        <div class="frame">
+          <video controls playsinline preload="none" poster="media/04-checklist.jpg" aria-labelledby="title-checklist">
+            <source src="media/04-checklist.mp4" type="video/mp4">
+            <track kind="captions" src="media/04-checklist.en.vtt" srclang="en" label="English">
+            <track kind="captions" src="media/04-checklist.ar.vtt" srclang="ar" label="العربية">
+            <a href="media/04-checklist.mp4">Open Before the second viewing video</a>
+          </video>
+        </div>
+        <div class="body">
+          <p class="type">Buyer checklist</p>
+          <h2 id="title-checklist">Before the second viewing</h2>
+          <p class="description">What to look at more closely when a home has made your shortlist.</p>
+          <div class="caption-row">
+            <label for="captions-checklist">Captions</label>
+            <select id="captions-checklist" aria-label="Captions for Before the second viewing">
+              <option value="off">Off</option><option value="en">English</option><option value="ar" lang="ar">العربية</option>
+            </select>
+          </div>
+        </div>
+      </article>
+
+      <article class="card wide" data-player="05-podcast" aria-labelledby="title-podcast">
+        <div class="frame">
+          <video controls playsinline preload="none" poster="media/05-podcast.jpg" aria-labelledby="title-podcast">
+            <source src="media/05-podcast.mp4" type="video/mp4">
+            <track kind="captions" src="media/05-podcast.en.vtt" srclang="en" label="English">
+            <track kind="captions" src="media/05-podcast.ar.vtt" srclang="ar" label="العربية">
+            <a href="media/05-podcast.mp4">Open Would you buy for space or for the week? video</a>
+          </video>
+        </div>
+        <div class="body">
+          <p class="type">Podcast excerpt</p>
+          <h2 id="title-podcast">Would you buy for space or for the week?</h2>
+          <p class="description">A conversation about choosing a home around the week you actually live.</p>
+          <div class="caption-row">
+            <label for="captions-podcast">Captions</label>
+            <select id="captions-podcast" aria-label="Captions for Would you buy for space or for the week?">
+              <option value="off">Off</option><option value="en">English</option><option value="ar" lang="ar">العربية</option>
+            </select>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <section class="stills" id="still-concepts" aria-labelledby="still-heading">
+      <h2 id="still-heading">Still creative concepts</h2>
+      <p class="description">An organic post and a paid placement mockup for review. Both use generated property imagery.</p>
+      <div class="still-grid">
+        <article class="still">
+          <img src="media/social-checklist.jpg" alt="Organic post mockup with a generated villa interior and a tip to try your daily route before judging the finishes." width="720" height="900" loading="lazy">
+          <div class="still-copy">
+            <p class="type">Organic post prototype</p>
+            <h3>The 5-minute layout test</h3>
+            <p class="description">A viewing tip designed for a shareable feed post.</p>
+            <a href="media/social-checklist.jpg" aria-label="Open full-quality image of The 5-minute layout test">Open full-quality image</a>
+          </div>
+        </article>
+        <article class="still">
+          <img src="media/paid-community.jpg" alt="Paid creative mockup with a generated terrace and an invitation to explore a SISU community briefing." width="720" height="900" loading="lazy">
+          <div class="still-copy">
+            <p class="type">Paid creative prototype</p>
+            <h3>Find the fit for your week</h3>
+            <p class="description">A community briefing invitation for a proposed paid placement.</p>
+            <a href="media/paid-community.jpg" aria-label="Open full-quality image of Find the fit for your week">Open full-quality image</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span class="brand-name">SISU Real Estate Dubai</span>
+      <a href="proposal.html">View the proposal</a>
+    </div>
+  </footer>
+
+  <script src="media/captions.js"></script>
+  <script>
+    for (const card of document.querySelectorAll("[data-player]")) {
+      const video = card.querySelector("video");
+      const select = card.querySelector("select");
+      const offlineCues = window.SISU_CAPTIONS?.[card.dataset.player];
+
+      if (location.protocol === "file:" && offlineCues && typeof VTTCue === "function") {
+        for (const label of [{ language: "en", name: "English" }, { language: "ar", name: "العربية" }]) {
+          const cues = offlineCues[label.language];
+          if (!Array.isArray(cues)) continue;
+
+          video.querySelector(`track[srclang="${label.language}"]`)?.remove();
+          const track = video.addTextTrack("captions", label.name, label.language);
+
+          for (const [start, end, line] of cues) {
+            track.addCue(new VTTCue(start, end, line));
+          }
+        }
+      }
+
+      select.addEventListener("change", () => {
+        for (const track of video.textTracks) {
+          track.mode = select.value === track.language ? "showing" : "disabled";
+        }
+      });
+
+      video.textTracks.addEventListener("change", () => {
+        const active = Array.from(video.textTracks).find(track => track.mode === "showing");
+        select.value = active?.language ?? "off";
+      });
+    }
+  </script>
+</body>
+</html>

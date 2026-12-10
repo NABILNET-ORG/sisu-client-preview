@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1e261f">
+  <meta name="description" content="A private SISU Real Estate Dubai landing page concept with an interactive villa film and a demonstration community explorer.">
+  <title>SISU Real Estate Dubai | Landing page concept</title>
+  <link rel="stylesheet" href="landing.css">
+  <script src="landing.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#communities">Skip to community explorer</a>
+  <main>
+    <section class="film-track" aria-labelledby="hero-heading">
+      <div class="film-stage">
+        <video class="film-video" data-src="media/hero.mp4" poster="media/hero.jpg" muted playsinline preload="auto" aria-hidden="true"></video>
+        <header class="site-header">
+          <a class="wordmark" href="index.html" aria-label="SISU Real Estate Dubai home">
+            <span>SISU</span>
+            <small>REAL ESTATE · DUBAI</small>
+          </a>
+          <nav class="header-nav" aria-label="Concept pages">
+            <a href="#communities">Communities</a>
+            <a class="nav-button" href="proposal.html">View proposal <span aria-hidden="true">→</span></a>
+          </nav>
+        </header>
+
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow hero-kicker">Private website concept</p>
+            <h1 id="hero-heading">Dubai homes,<br><em>in closer view.</em></h1>
+            <p class="hero-summary">Explore villas, townhouses and the neighbourhoods around them.</p>
+            <a class="button button-light" href="#communities">Explore communities <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="film-footer">
+          <p class="media-caption"><span class="caption-dot" aria-hidden="true"></span>AI-generated villa concept · Fictional property</p>
+          <div class="film-controls" role="group" aria-label="Villa film controls" hidden>
+            <button type="button" class="film-button" data-step="-1" aria-label="Previous point in the film"><span aria-hidden="true">←</span></button>
+            <div class="film-progress">
+              <span class="film-help">Scroll to explore</span>
+              <span class="film-meter" aria-hidden="true"><span></span></span>
+            </div>
+            <button type="button" class="film-button" data-step="1" aria-label="Next point in the film"><span aria-hidden="true">→</span></button>
+          </div>
+          <p class="sr-only" id="film-announcement" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="community-section" id="communities" aria-labelledby="community-heading">
+      <div class="content-width">
+        <div class="section-heading">
+          <h2 id="community-heading">Explore Dubai<br><em>by community.</em></h2>
+          <p>Start with the neighbourhood. Compare the surroundings and decide what you’d like to see on a viewing.</p>
+        </div>
+        <div class="community-card">
+          <figure class="community-photo" role="img" aria-label="AI-generated illustration of a Dubai-style villa, unrelated to the selected community">
+            <figcaption>AI-generated illustration</figcaption>
+          </figure>
+          <div class="community-copy">
+            <p class="eyebrow">Community explorer demo</p>
+            <label for="community-select">Choose a neighbourhood</label>
+            <div class="select-wrap">
+              <select id="community-select">
+                <option value="ranches">Arabian Ranches</option>
+                <option value="hills">Dubai Hills Estate</option>
+                <option value="springs">The Springs</option>
+              </select>
+            </div>
+            <div class="community-result" aria-live="polite" aria-atomic="true">
+              <h3 id="community-name">Arabian Ranches</h3>
+              <p id="community-description">Start with villa layouts, outdoor space and access to the places you visit every week.</p>
+              <p class="community-prompt" id="community-prompt">On a viewing, compare garden orientation, privacy and road access.</p>
+            </div>
+            <button class="button button-dark" type="button" id="show-inquiry">Preview an enquiry <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="next-section" aria-labelledby="next-heading">
+      <div class="content-width next-inner">
+        <div>
+          <p class="eyebrow">Private client preview</p>
+          <h2 id="next-heading">Review the proposal.</h2>
+        </div>
+        <div class="next-links">
+          <a href="proposal.html">Project proposal in English <span aria-hidden="true">→</span></a>
+          <a href="proposal-ar.html"><span lang="ar" dir="rtl">مقترح المشروع بالعربية</span> <span aria-hidden="true">→</span></a>
+          <a href="samples.html">Creative samples <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="content-width footer-inner">
+      <a class="wordmark" href="index.html" aria-label="SISU Real Estate Dubai home">
+        <span>SISU</span>
+        <small>REAL ESTATE · DUBAI</small>
+      </a>
+      <p>Website concept for review. The visuals do not represent an active listing.</p>
+    </div>
+  </footer>
+
+  <dialog class="inquiry-dialog" aria-labelledby="inquiry-heading">
+    <div class="dialog-header">
+      <p class="eyebrow">Enquiry demo</p>
+      <form method="dialog"><button class="dialog-close" aria-label="Close enquiry preview" autofocus>×</button></form>
+    </div>
+    <h2 id="inquiry-heading">Your enquiry preview</h2>
+    <p class="dialog-example" id="inquiry-message"></p>
+    <p class="dialog-note">This prototype has no submission or contact fields.</p>
+  </dialog>
+</body>
+</html>

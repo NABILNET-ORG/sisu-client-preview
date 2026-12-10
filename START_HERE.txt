@@ -1,0 +1,14 @@
+SISU REAL ESTATE DUBAI
+The Viewing Test · Private proposal for review
+
+1. Extract this ZIP as one folder.
+2. Open index.html in a browser. Scroll over the villa film to move through it.
+3. Open proposal.html for English, proposal-ar.html for Arabic, or the matching PDFs.
+4. Open samples.html for five film prototypes and two still creatives. Use English, Arabic or Off under each video.
+5. Open COVER_NOTE_EN.txt or COVER_NOTE_AR.txt for the accompanying message.
+
+If your browser blocks a local file or its media, serve this extracted folder locally:
+    python -m http.server 8765 --bind 127.0.0.1
+Then open http://127.0.0.1:8765 in that browser. On Windows you can use py -m http.server 8765 --bind 127.0.0.1.
+
+These are review concepts. The homes and people are synthetic. No SISU agent voice or likeness is used, and the enquiry panel does not submit anything.
