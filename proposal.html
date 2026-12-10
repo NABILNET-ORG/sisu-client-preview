@@ -53,6 +53,11 @@ section{padding:3.3rem 0;border-top:1px solid var(--line)}section h2{margin-bott
 @media print{#podcast{break-inside:avoid} #podcast h2{font-size:18pt;margin-bottom:8pt} #podcast .card{font-size:9.5pt;line-height:1.4} #podcast .card p{margin-top:5pt}}
 #recording-guide h2{margin-top:.55rem}#recording-guide .card[lang]{background:var(--light)}#recording-guide [lang=ar]{font-family:Tahoma,Arial,sans-serif;line-height:1.75}#recording-guide .grid2{margin-top:1rem}#recording-guide .delivery{border-inline-start:3px solid var(--coral);padding-inline-start:1rem;margin-top:1.2rem}
 @media print{#recording-guide{break-before:page;break-after:page;padding:0;border:0;font-size:10.8pt;line-height:1.45}#recording-guide h2{margin:5pt 0 9pt}#recording-guide h3{font-size:12pt}#recording-guide .grid2{gap:8pt;margin-top:9pt}#recording-guide .card{padding:9pt}#recording-guide .card p{margin-top:4pt}#recording-guide .delivery{margin-top:10pt}#recording-guide [lang=ar]{line-height:1.55}}
+.example{margin-top:1.3rem;padding:1.15rem 1.4rem;border-inline-start:3px solid var(--coral);background:var(--light)}
+.example p+p{margin-top:.55rem}.example a{font-weight:bold}.allocation table{font-variant-numeric:tabular-nums}.allocation tfoot{background:var(--light)}.allocation td:last-child{font-weight:750}
+[dir=rtl] .amount{letter-spacing:0}[dir=rtl] .card p{line-height:1.7}
+@media(max-width:620px){.allocation table{font-size:.8rem;table-layout:fixed}.allocation th,.allocation td{padding:.55rem .12rem;overflow-wrap:anywhere}.allocation th:first-child{width:29%}.amount{font-size:2.4rem}.hero h1{font-size:clamp(2.7rem,13vw,4rem)}}
+@media print{.formats{break-before:page}.example{margin-top:10pt;padding:9pt}.example p+p{margin-top:4pt}.allocation{margin-top:14pt;padding-top:10pt}.allocation th,.allocation td{padding:6pt}.allocation table{font-size:10pt}.start{break-before:page}.start .card{font-size:10pt}.start .grid2{gap:9pt}.start .example{margin-top:15pt} .formats h2,.dark:not(.managed-operations) h2{font-size:19pt;margin-bottom:7pt} .formats .intro{margin-bottom:7pt}.formats{padding-top:0}.grid3{gap:8pt}.hero .lede{font-size:13pt}.hero p:not(.eyebrow){max-width:60ch}.hero .amount{font-size:32pt}.hero .budget dl div{padding:5pt 0}.hero .budget p:last-child{font-size:10pt}.hero .budget{box-sizing:border-box}.hero .actions{display:flex!important;margin-top:10pt}.hero .action{padding:5pt 10pt}.hero .example{font-size:10.5pt}.dark:not(.managed-operations) .card p,#podcast .card p{line-height:1.38}.managed-operations .card{font-size:9.5pt}}
 </style>
 <link rel="icon" href="assets/sisu-logo.png">
 </head>
@@ -65,18 +70,19 @@ section{padding:3.3rem 0;border-top:1px solid var(--line)}section h2{margin-bott
 <header class="hero wrapper">
 <div><p class="eyebrow">SISU Real Estate Dubai · Three-month proposal</p>
 <h1>The Viewing Test</h1>
-<p class="lede">A series that helps buyers and sellers make better property decisions, and gives them a reason to start a conversation with SISU.</p>
+<p class="lede">Six SISU agents, six Dubai communities. Each week, a buyer or seller gets a practical answer from the agent who knows the area and a direct way to arrange a viewing or discuss a sale.</p>
 <p class="recipient">Prepared for Omar Zein, Managing Director, by nabilnet.ai.</p>
 <div class="actions"><a class="action primary" href="samples.html">Watch the samples</a><a class="action" href="index.html">Open the landing demo</a></div>
 </div>
-<aside class="budget" aria-label="Initial pilot budget">
-<p class="eyebrow">Initial pilot ceiling</p><p class="amount">AED 5,000</p>
-<dl><div><dt>AI production</dt><dd>AED 3,000</dd></div><div><dt>Ads or boosting</dt><dd>AED 2,000</dd></div></dl>
-<p>We treat this as the total across the pilot until Omar confirms the budget period. Review and approval come before any spend.</p>
-</aside>
-</header>
-<section><div class="wrapper">
-<h2>Five proposed video formats</h2>
+<aside class="budget" aria-label="Monthly campaign budget"><p class="eyebrow">Monthly campaign budget</p><p class="amount">AED 5,000</p>
+<dl><div><dt>AI production</dt><dd>AED 3,000</dd></div><div><dt>Ads or boosting</dt><dd>AED 2,000</dd></div></dl><p><strong>AED 15,000 over three months.</strong> SISU approves spending and receives a monthly breakdown of actual costs.</p></aside></header>
+<section class="journey"><div class="wrapper"><h2>From content to clients</h2>
+<div class="grid3">
+<article class="card"><h3>1 · Start with a question</h3><p>Would you trade a bigger garden for afternoon shade? We turn questions from real viewings into short films, posts and conversations led by the relevant agent.</p></article>
+<article class="card"><h3>2 · Show the difference</h3><p>A side-by-side comparison or a walk through the property gives the viewer evidence. A community page then brings together the agent, relevant homes and ways to get in touch.</p></article>
+<article class="card"><h3>3 · Follow the inquiry</h3><p>A buyer can ask a question on WhatsApp or request a viewing. We help SISU connect the inquiry to the right agent and track which conversations lead to visits.</p></article></div>
+</div></section>
+<section class="formats"><div class="wrapper"><h2>Five proposed video formats</h2>
 <p class="intro">These test videos show how SISU agents can guide a viewing using AI versions of their likenesses and voices, with their permission. The properties are illustrative. We’ll agree on the final topics and scripts with SISU before production.</p>
 <div class="card comparison"><h3>Compare the two resolutions</h3><p>To keep testing costs and credit use low, we generated each video at 480p and upscaled it to 1080p. Compare both versions under Resolution without losing your place. English and Arabic captions are optional. We can generate the final films at a higher native resolution agreed with SISU.</p><a href="samples.html">Watch the available tests ↗</a></div>
 <ol class="prototypes">
@@ -86,32 +92,25 @@ section{padding:3.3rem 0;border-top:1px solid var(--line)}section h2{margin-bott
 <li><span class="eyebrow">Abed Al Haj</span><b>At the sales gallery</b><p>Compare the privacy of two gardens on the same scale model.</p></li>
 <li><span class="eyebrow">Ahmad Albanna & Nahla Saad</span><b>Two agents, one question</b><p>Would you choose a bigger garden or a shaded spot you can use every day?</p></li>
 </ol>
-<p class="fine">Nabil supplied <a href="https://www.instagram.com/heyserhant/" rel="noreferrer">@heyserhant</a> as a presentation reference. We could verify the profile, but individual posts weren’t accessible in our check. The five SISU concepts and treatments are original.</p>
 </div></section>
-<section id="podcast"><div class="wrapper">
-<h2>From short tests to a weekly podcast</h2>
+<section id="podcast"><div class="wrapper"><h2>A week with SISU</h2>
 <div class="grid3">
-<article class="card"><h3>Video length</h3><p>The agent tests run 30 seconds each. The podcast test is planned for 45 seconds. In production, each original agent video will run at least one minute, with more time for topics that need it.</p></article>
-<article class="card"><h3>One podcast each week</h3><p>Two SISU agents will discuss a question from different points of view. SISU chooses how long each episode runs. The weekly podcast is in addition to the one or two longer conversations planned per active month.</p></article>
-<article class="card"><h3>YouTube and Reels</h3><p>We’ll set up a YouTube channel for SISU, publish full episodes there and edit highlights into vertical Reels and YouTube Shorts. SISU’s team can suggest podcast and Reel topics based on questions clients ask during viewings.</p></article>
-</div></div></section>
-<section class="dark"><div class="wrapper">
-<p class="eyebrow">The repeatable workflow</p><h2>One good test, every episode</h2>
-<div class="grid3">
-<article class="card"><h3>Show a decision</h3><p>Open with one clear question. Use approved property footage or a dated source when making a market or listing claim. Give the audience a second episode or a concrete next step.</p></article>
-<article class="card"><h3>Make it repeatable</h3><p>Use the same briefing, fact-check and approval steps for every agent. Target six agent posts Monday through Saturday, plus one or two extras on those days, once cost and approvals support the rhythm. Consider one or two longer conversations in an active month.</p></article>
-<article class="card"><h3>Check captions and inquiries</h3><p>Test selectable English, Arabic and Off in each approved placement. Present English audio with human-reviewed tracks. Verify call, WhatsApp text, form and DM intake before release.</p></article>
-</div>
+<article class="card"><h3>Six community videos</h3><p>Our weekly target is one English video per agent, Monday to Saturday, plus one or two extra clips on those days. The tests are 30 seconds. Each original agent film will run at least one minute, with more time as the subject requires.</p></article>
+<article class="card"><h3>One weekly podcast</h3><p>Two agents debate one choice. Our 45-second test illustrates the format. SISU chooses the episode length and suggests topics for podcasts and Reels. We also plan one or two longer conversations per active month.</p></article>
+<article class="card"><h3>YouTube and short clips</h3><p>We’ll set up SISU’s YouTube channel, publish the full episodes and cut vertical highlights for Reels and YouTube Shorts. We’ll prepare English captions and natural Arabic translations for each release.</p></article></div>
 </div></section>
-<section class="milestones"><div class="wrapper"><h2>Three months. Three decisions.</h2>
+<section class="dark"><div class="wrapper"><h2>Where clients find you</h2>
 <div class="grid3">
-<article class="card"><p class="eyebrow">Month 1</p><h3>Prove the format</h3><p>Review samples, confirm agent and community assignments, check rights and captions, record the lead baseline, and test all four inquiry routes with dummy data.</p><span class="gate">Go when samples, permissions and lead owners are approved. Hold release if they’re missing.</span></article>
-<article class="card"><p class="eyebrow">Month 2</p><h3>Build a publishing rhythm</h3><p>Start with a small approved batch. Track viewing behavior, inbound inquiries, production time and AI costs. Choose a single placement for an initial paid test if the evidence supports it.</p><span class="gate">Go on paid only after creative, attribution, staffing and spend are approved.</span></article>
-<article class="card"><p class="eyebrow">Month 3</p><h3>Judge the value</h3><p>Review qualified inquiries, booked and attended viewings, cost per qualified paid lead where measurable, and production cost. Keep attribution gaps visible.</p><span class="gate">Continue, revise or stop with Omar. Any increase depends on demonstrated work, progress and value.</span></article>
-</div>
-<p class="fine">The AI and paid-media ceilings stay separate. Unused funds remain unspent. We’ll approve each release first and record committed and actual spend against the cap.</p>
-<div class="allocation"><h3>Illustrative allocation within the initial cap</h3><table><thead><tr><th scope="col">Phase</th><th scope="col">AI production</th><th scope="col">Ads or boosting</th></tr></thead><tbody><tr><th scope="row">Month 1 · Validate</th><td>800</td><td>0</td></tr><tr><th scope="row">Month 2 · First batch</th><td>1,200</td><td>750</td></tr><tr><th scope="row">Month 3 · Optimize</th><td>1,000</td><td>1,250</td></tr></tbody><tfoot><tr><th scope="row">Total</th><td>3,000</td><td>2,000</td></tr></tfoot></table><p class="fine">These are spend ceilings for review, in AED. We keep Month 1 media spend at zero while we test the creative and lead routes. Unused amounts stay unspent unless SISU approves a revised allocation.</p></div>
+<article class="card"><h3>Instagram and Facebook</h3><p>We plan, write, edit and schedule the posts. Short tours and saved checklists help families compare homes. We use the strongest responses to choose what to promote.</p></article>
+<article class="card"><h3>LinkedIn and search</h3><p>We turn agent insights into LinkedIn posts for owners and investors. We review search terms, community page titles and competing agencies’ content to identify questions SISU can answer better.</p></article>
+<article class="card"><h3>Paid reach</h3><p>We choose a focused Google Ads search campaign or a promoted social post based on the audience. Each ad leads to one relevant page or conversation so we can assess inquiry quality.</p></article></div>
 </div></section>
+<section class="milestones" id="campaign-budget"><div class="wrapper"><h2>The first three months</h2>
+<div class="grid3">
+<article class="card"><h3>Month 1 · Launch</h3><p>We agree on the six communities, review current inquiries and prepare the first scripts. After SISU approves the agent samples and property facts, we publish the first set and test one route to contact an agent.</p></article>
+<article class="card"><h3>Month 2 · Expand</h3><p>We build toward the weekly schedule, launch the podcast and compare two approaches to the same buyer question. We promote the stronger one once SISU approves the placement and amount.</p></article>
+<article class="card"><h3>Month 3 · Decide</h3><p>We compare qualified inquiries and attended viewings by community and channel. Together we decide what to continue, what to change and whether the results justify more investment.</p></article></div><div class="allocation"><h3>Campaign budget in AED</h3><table><thead><tr><th scope="col">Period</th><th scope="col">AI production</th><th scope="col">Ads &amp; boosting</th><th scope="col">Total</th></tr></thead><tbody><tr><th scope="row">Month 1</th><td>3,000</td><td>2,000</td><td>5,000</td></tr><tr><th scope="row">Month 2</th><td>3,000</td><td>2,000</td><td>5,000</td></tr><tr><th scope="row">Month 3</th><td>3,000</td><td>2,000</td><td>5,000</td></tr></tbody><tfoot><tr><th scope="row">3 months</th><td>9,000</td><td>6,000</td><td>15,000</td></tr></tfoot></table><p class="fine">AI credits cover generation of the approved video and voice material. Advertising funds go to approved placements. We agree on episode length and volume within the monthly budget. Unused amounts stay unspent unless SISU approves a change.</p></div><div class="example"><h3>What Omar sees each month</h3><p>Each month, Omar receives a breakdown of spend, inquiries by source, response times, qualified leads, and viewings booked and attended. We agree with SISU on what qualifies a lead, such as a known budget, preferred community and moving date. Where the source is clear, we report the advertising cost per qualified inquiry.</p></div>
+<div class="example"><h3>One week in practice · Illustrative topics</h3><p><b>Mon–Wed</b> · Omar revisits a villa at rush hour. Racha shows what guests can see from the entrance. Houssam walks the route to the metro.</p><p><b>Thu–Sat</b> · Abed compares garden boundaries. Ahmad checks room for play. Nahla tests afternoon shade. Their podcast brings both views together, with a short clip inviting viewers to share their choice.</p></div></div></section>
 <section id="recording-guide"><div class="wrapper">
 <p class="eyebrow">For each agent · Recording guide</p><h2>Photos, voice and movement</h2><p>Please use your usual work clothes and soft, even light. A steady phone with the main camera at 1080p or 4K is enough. Keep filters, portrait blur and beauty effects off.</p>
 <div class="grid2"><article class="card"><h3>01 · Full-length photos</h3><p>Stand with your feet and both hands fully visible, fingers relaxed. Take front, left and right 45°, both profile and back views. Record a slow full turn, then walk a few steps while explaining a feature.</p></article>
@@ -122,21 +121,13 @@ section{padding:3.3rem 0;border-top:1px solid var(--line)}section h2{margin-bott
 <div class="grid2"><article class="card" lang="en" dir="ltr"><h3>English · Read aloud</h3><p>What would you do with an extra twenty minutes every morning? Last week, I visited two homes in Dubai. One had a beautiful terrace. The other was a five-minute walk from school. I loved the terrace, but then I tried the school run at eight in the morning. That changed my mind. When you visit a home, try one part of your daily routine. You might be surprised by what matters most.</p></article>
 <article class="card" lang="ar" dir="rtl"><h3>العربية · نص للقراءة بصوت مسموع</h3><p>متى كانت آخر مرة زرت فيها منزلًا مرتين في اليوم نفسه؟ زرت شقّة في دبي عند العاشرة صباحًا، وأعجبني هدوء الشرفة وإطلالتها على الحديقة. وعندما عدت عند الخامسة عصرًا، كانت الحديقة مليئة بالأطفال. بالنسبة إليّ، كان ذلك أجمل ما في المكان. لكن لو كنت أعمل من المنزل، لاخترت غرفة تطلّ على الجهة الأخرى. وأنت، في أيّ وقت تحبّ أن تزور المنزل قبل أن تقرّر؟</p></article></div>
 </div></section>
-<section><div class="wrapper"><h2>What we need from SISU</h2>
+<section class="start"><div class="wrapper"><h2>What we need from SISU</h2>
 <div class="grid2">
-<article class="card"><h3>Agent recordings and permissions</h3><ul><li>Each participating agent supplies approved originals using the <a href="#recording-guide">recording guide</a>.</li><li>Written permission covering which face and voice can be generated, sample review, approved vendors, time limit, retention and revocation. Obtain separate organic and paid approvals before use in those placements.</li><li>Assign one approval contact for agent scripts, likeness, captions and publish-ready versions. Use a secure channel for source recordings.</li></ul></article>
-<article class="card"><h3>Materials, accounts and leads</h3><ul><li>Brand kit, licensed footage, approved listing information and permission for the intended channels. Confirm publication and property advertising approval owners.</li><li>Start with a walkthrough of the current CRM and inbound lead process. Use dummy records to test handoff and attribution. If limited CRM access later adds value, agree its purpose, role and expiry and use read-only, least-privilege access.</li><li>Confirm approved vendors, privacy terms, retention and follow-up permissions before sending recordings or customer data. No credentials are needed for this review.</li></ul></article>
-</div>
+<article class="card"><h3>Agents and communities</h3><p>Confirm the six agents, the community each represents and the clients they want to reach. Share a real question from a buyer and one from an owner for each area, without personal details.</p></article>
+<article class="card"><h3>Approved materials</h3><p>Use the <a href="#recording-guide">recording guide</a> for each agent. Share brand files, current listings, floor plans and footage cleared for use. Identify who confirms prices, availability and advertising permissions.</p></article>
+<article class="card"><h3>Likeness and publication</h3><p>Agree in writing on voice and likeness use, providers, storage period and withdrawal. Each agent reviews a sample. SISU approves scripts, captions and final edits, with separate consent for organic posts and paid ads.</p></article>
+<article class="card"><h3>Accounts and inquiries</h3><p>Confirm official channels and who responds to calls, WhatsApp, forms and direct messages. Show us how your CRM assigns a sample inquiry. We can agree on limited access later if needed. No passwords or client records are needed for this review.</p></article></div><div class="example"><h3>What we’ll bring to the meeting</h3><p>We’ll show the proposed journey from a video to a community page, then to an agent. For example, a family interested in The Valley could ask for two homes with shaded gardens within its budget. The agent can reply with a shortlist and offer a viewing time.</p><p>The interactive landing page is a preview. Connecting it to live listings and your CRM would follow a separate review of the website and access needed.</p></div><div class="example"><h3>Our first planning meeting</h3><p>Omar, which two communities should we feature first? Who will approve the weekly calendar and follow up on inquiries? Once we agree on those priorities, we’ll send the first scripts, proposed publication dates and a sample monthly report for review.</p><p><a href="samples.html">Review the samples</a> · <a href="index.html">Explore the landing page</a></p></div>
 </div></section>
-<section><div class="wrapper"><h2>Questions for Omar</h2>
-<div class="grid2">
-<article class="card"><h3>Editorial and publication</h3><ul><li>Which six agents and communities should be in the pilot? What buyers or sellers should each track prioritize?</li><li>Which accounts are official, who owns them and who gives publication and boost approval?</li><li>Could you share two or three @heyserhant post links and what you like about them? What posting frequency and long-form rhythm can the team reliably approve?</li></ul></article>
-<article class="card"><h3>Budget and lead handling</h3><ul><li>Is AED 5,000 the total for the three months? We’ve assumed it is until you confirm the period.</li><li>Who handles calls, WhatsApp, forms and DMs, during what hours, and who covers absences?</li><li>How are sources, response times, qualified inquiries and viewings recorded now? Who can walk us through sample dummy records and agree on the first success indicators?</li></ul></article>
-</div>
-</div></section>
-<section><div class="wrapper"><h2>Cover note</h2><div class="card">
-<p>Hi Omar, we’ve prepared The Viewing Test, a three-month SISU campaign proposal with an interactive landing demo and short AI video tests featuring your team. We’ll agree on the topics and scripts together. Please tell us which formats and communities you want to prioritize, who should review agent permissions and lead routing, and whether the AED 5,000 ceiling covers the full pilot. We can then review the first milestone together before any publication or spend.</p>
-</div></div></section>
 <section class="dark managed-operations" id="managed-digital-operations" aria-labelledby="managed-operations-title"><div class="wrapper">
 <h2 id="managed-operations-title">Managed Digital Operations</h2>
 <p class="intro">Omar, we can act as SISU’s digital operations team. One point of contact can take ownership of the day-to-day work your team does online, from property listings and lead follow-up to IT and back-office support.</p>
@@ -148,7 +139,7 @@ section{padding:3.3rem 0;border-top:1px solid var(--line)}section h2{margin-bott
 <article class="card"><h3>Back office and team support</h3><p>Organize shared files, forms, templates and approvals. Set up agent onboarding and offboarding, renewal reminders, and document and invoice intake for the relevant SISU owner.</p></article>
 <article class="card"><h3>Automation and internal tools</h3><p>Connect the tools SISU already uses, automate repetitive steps and build dashboards or internal tools where they save the team time.</p></article>
 </div>
-<p class="fine"><strong>Where we start.</strong> Pilot one complete workflow in one community, from a listing update to the agent handoff and viewing. We’ll agree on service hours, ownership and a monthly operating scope with Omar. SISU retains its accounts, data and final approvals for listings, brokerage and financial decisions. We’ll quote this service separately from the campaign pilot budget.</p>
+<p class="fine"><strong>Where we start.</strong> Pilot one complete workflow in one community, from a listing update to the agent handoff and viewing. We’ll agree on service hours, ownership and a monthly operating scope with Omar. SISU retains its accounts, data and final approvals for listings, brokerage and financial decisions. These additional services have a separate scope from the campaign.</p>
 </div></section>
 </main>
 <footer class="wrapper foot"><span>nabilnet.ai · Campaign review</span><a href="proposal-ar.html" lang="ar">النسخة العربية</a></footer>
