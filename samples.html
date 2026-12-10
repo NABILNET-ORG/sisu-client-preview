@@ -51,17 +51,6 @@
       width: fit-content;
       text-decoration: none;
     }
-    .brand strong {
-      font-size: 1.45rem;
-      font-weight: 800;
-      letter-spacing: -0.08em;
-    }
-    .brand span {
-      border-left: 1px solid var(--line);
-      padding-left: 0.55rem;
-      font-size: 0.82rem;
-      font-weight: 700;
-    }
     .site-nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.3rem; }
     .site-nav a, .site-footer a {
       font-size: 0.9rem;
@@ -253,13 +242,18 @@
     .stage:is(:fullscreen,.maximized) .controls{width:min(100%,400px)}
     @media(orientation:landscape) and (max-height:550px){.stage:is(:fullscreen,.maximized){flex-direction:row}.stage:is(:fullscreen,.maximized) .frame{width:56.25dvh}.stage:is(:fullscreen,.maximized) .controls{width:50vw}}
     @media(min-width:63.01rem){.gallery{max-width:1140px;margin-inline:auto}}
-  </style>
+  .sisu-mark{display:block;width:clamp(82px,8vw,110px);height:auto}
+.wordmark{display:inline-block;padding-block:12px}
+@media(max-width:620px){.wordmark{padding:0}.sisu-mark{width:80px}}
+@media print{.site-nav{display:block;border:none}.site-nav nav{min-height:auto;padding:0}.site-nav ul{display:none}.wordmark{padding:0 0 8pt}.sisu-mark{width:65pt}}
+</style>
+<link rel="icon" href="assets/sisu-logo.png">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to the videos</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html"><strong>SISU</strong><span>Real Estate Dubai</span></a>
+      <a class="brand" href="index.html"><img class="sisu-mark" src="assets/sisu-logo.png" alt="SISU Real Estate" width="532" height="446"></a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="index.html">Overview</a>
         <a href="proposal.html">Proposal</a>

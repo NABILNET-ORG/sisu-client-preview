@@ -46,11 +46,16 @@ section{padding:3.3rem 0;border-top:1px solid var(--line)}section h2{margin-bott
 @media(print){.site-nav,.actions{display:none}.wrapper{width:auto}.hero{padding:0 0 1.25rem}.card,.budget,.prototypes li{break-inside:avoid}.dark{background:white;color:var(--forest)}.dark p:not(.eyebrow){color:var(--forest)}section,.dark{padding:1.2rem 0}}
 .allocation{margin-top:1.6rem;padding-top:1.1rem;border-top:1px solid var(--line)}.allocation table{border-collapse:collapse;margin-top:.7rem;width:100%;font-size:.92rem}.allocation th,.allocation td{padding:.55rem .4rem;border-bottom:1px solid var(--line);text-align:start}.allocation td{white-space:nowrap}.allocation tfoot{font-weight:750}@media(print){.allocation{break-inside:avoid}}
 .comparison{margin-bottom:1.6rem;background:var(--light)}.comparison a{display:inline-block;margin-top:.7rem;font-weight:bold} @media print{h2,h3{break-after:avoid} .prototypes,.grid3,.grid2{break-inside:avoid} .comparison{padding:.8rem}}
+.sisu-mark{display:block;width:clamp(82px,8vw,110px);height:auto}
+.wordmark{display:inline-block;padding-block:12px}
+@media(max-width:620px){.wordmark{padding:0}.sisu-mark{width:80px}}
+@media print{.site-nav{display:block;border:none}.site-nav nav{min-height:auto;padding:0}.site-nav ul{display:none}.wordmark{padding:0 0 8pt}.sisu-mark{width:65pt}}
 </style>
+<link rel="icon" href="assets/sisu-logo.png">
 </head>
 <body>
 <header class="site-nav"><nav class="wrapper" aria-label="ملفات العرض">
-<a class="wordmark" href="index.html" lang="en">SISU</a>
+<a class="wordmark" href="index.html" lang="en"><img class="sisu-mark" src="assets/sisu-logo.png" alt="SISU Real Estate" width="532" height="446"></a>
 <ul><li><a href="index.html">عرض الصفحة التفاعلية</a></li><li><a href="samples.html">نماذج الفيديو</a></li><li><a class="lang" href="proposal.html" lang="en">English</a></li></ul>
 </nav></header>
 <main>
