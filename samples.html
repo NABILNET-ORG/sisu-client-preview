@@ -279,6 +279,26 @@
     .stage:is(:fullscreen,.maximized) .controls{width:min(100%,400px)}
     @media(orientation:landscape) and (max-height:550px){.stage:is(:fullscreen,.maximized){flex-direction:row}.stage:is(:fullscreen,.maximized) .frame{width:56.25dvh}.stage:is(:fullscreen,.maximized) .controls{width:50vw}}
     @media(min-width:70.01rem){.gallery{max-width:1280px;margin-inline:auto}}
+    .sample-links{display:flex;flex-wrap:wrap;column-gap:1.5rem}
+    .podcast{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:center;scroll-margin-top:1.5rem}
+    .podcast .body{padding:clamp(1.3rem,3vw,3.2rem)}
+    .podcast h2{font-size:clamp(2.5rem,4vw,4.2rem)}
+    .podcast .byline{font-weight:650;margin:.5rem 0 0}
+    .podcast .frame{aspect-ratio:16/9;width:100%}
+    .podcast .cover::before,.podcast .cover::after{content:none}
+    .podcast .caption{top:76%;font-size:clamp(15px,3.65cqw,50px);border-radius:.32em}
+    .podcast .controls{grid-template-columns:1fr 1.2fr 1fr;align-items:end;max-width:36rem;margin:auto}
+    .podcast .controls button{grid-column:auto;min-height:40px}
+    .podcast .stage:is(:fullscreen,.maximized){flex-direction:column}
+    .podcast .stage:is(:fullscreen,.maximized) .frame{width:min(100vw,calc((100dvh - 95px - env(safe-area-inset-bottom))*16/9))}
+    .podcast .stage:is(:fullscreen,.maximized) .controls{width:min(100%,36rem);margin:0}
+    @media(max-width:56rem){.podcast{grid-template-columns:minmax(0,1fr)}}
+    @media(max-width:29rem){
+      .podcast .caption{top:65%}
+      .podcast .controls{grid-template-columns:2fr 3fr}
+      .podcast .controls button{grid-column:1/-1}
+      .podcast .stage:is(:fullscreen,.maximized) .frame{width:min(100vw,calc((100dvh - 146px - env(safe-area-inset-bottom))*16/9))}
+    }
     @media(max-width:79rem){.controls select{font-size:13px;padding-inline:2px}.controls{grid-template-columns:2fr 3fr;padding-inline:8px;gap:6px}}
   .sisu-mark{display:block;width:clamp(82px,8vw,110px);height:auto}
 .wordmark{display:inline-block;padding-block:12px}
@@ -306,7 +326,10 @@
       <h1>Sample videos</h1>
       <p>These test videos show how SISU agents can guide a viewing using AI versions of their likenesses and voices, with their permission. The properties are illustrative. We’ll agree on the final topics and scripts with SISU before production.</p>
       <aside class="disclosure">To keep testing costs and credit use low, we generated each video at 480p and upscaled it to 1080p. Compare both versions under Resolution without losing your place. English and Arabic captions are optional. We can generate the final films at a higher native resolution agreed with SISU.</aside>
-      <a class="jump-link" href="#still-concepts">Jump to the still creative concepts</a>
+      <div class="sample-links">
+        <a class="jump-link" href="#podcast">Watch the podcast</a>
+        <a class="jump-link" href="#still-concepts">Jump to the still creative concepts</a>
+      </div>
     </div>
 
     <div class="gallery">
@@ -382,6 +405,27 @@
         </div>
         <div class="body"><p class="type">Abed Al Haj · 30 sec</p><h2 id="title-abed">At the sales gallery</h2><p class="description">Compare two identical floor plans and see how the view beyond each garden changes your privacy.</p></div>
       </article>
+      <article class="card podcast" data-player="podcast" id="podcast" aria-labelledby="title-podcast">
+        <div class="stage">
+          <div class="frame">
+            <video playsinline controls controlslist="nofullscreen noremoteplayback" disablepictureinpicture preload="none" poster="media/podcast.jpg" aria-label="Ahmad Albanna and Nahla Saad · Which garden would you actually use?" src="media/podcast-1080p.mp4"></video>
+            <button class="cover" type="button" hidden aria-label="Play the 45-second podcast with Ahmad Albanna and Nahla Saad"></button>
+            <div class="caption" hidden></div>
+          </div>
+          <div class="controls">
+            <label>Captions<select class="lang"><option value="off">Off</option><option value="en" selected>English</option><option value="ar" lang="ar">العربية</option></select></label>
+            <label>Resolution<select class="quality"><option value="1080p" selected>1080p Upscaled</option><option value="480p">480p Original</option></select></label>
+            <button type="button">Full screen</button>
+          </div>
+          <div role="status"></div>
+        </div>
+        <div class="body">
+          <p class="type">SISU Conversations · Podcast · 45 sec</p>
+          <h2 id="title-podcast">Which garden would you actually use?</h2>
+          <p class="byline">Ahmad Albanna &amp; Nahla Saad</p>
+          <p class="description">Ahmad wants room for the kids to play. Nahla wants shade at four and a private spot for breakfast. Which villa would you pick?</p>
+        </div>
+      </article>
     </div>
     <section class="stills" id="still-concepts" aria-labelledby="still-heading">
       <h2 id="still-heading">Still creative concepts</h2>
@@ -416,7 +460,7 @@
     </div>
   </footer>
 
-  <script src="media/film-data.js"></script>
-  <script src="media/players.js"></script>
+  <script src="media/film-data.js?v=5"></script>
+  <script src="media/players.js?v=5"></script>
 </body>
 </html>

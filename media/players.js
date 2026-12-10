@@ -9,12 +9,16 @@ for (const card of document.querySelectorAll('[data-player]')) {
     const image = new Image();
     image.src = v.poster;
     image.alt = '';
-    const time = document.createElement('span');
-    time.className = 'duration';
-    time.textContent = '0:30';
-    const play = document.createElement('span');
-    play.className = 'play-disc';
-    cover.append(image,time,play);
+    cover.append(image);
+    // The landscape podcast poster already includes its play symbol and duration.
+    if (cover.querySelector('.cover-copy')) {
+      const time = document.createElement('span');
+      time.className = 'duration';
+      time.textContent = '0:30';
+      const play = document.createElement('span');
+      play.className = 'play-disc';
+      cover.append(time,play);
+    }
     function showCover(visible) {
       const focused = document.activeElement === (visible ? v : cover);
       cover.hidden = !visible;
