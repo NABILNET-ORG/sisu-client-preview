@@ -97,7 +97,8 @@ async function startVilla() {
 }
 
 async function loadVilla() {
-  const source = villaVideo.dataset.src;
+  const phoneLayout = window.matchMedia('(max-width: 640px)').matches;
+  const source = phoneLayout ? villaVideo.dataset.mobileSrc : villaVideo.dataset.src;
   if (window.location.protocol !== 'file:') {
     try {
       const response = await fetch(source, { headers: { Range: 'bytes=0-0' } });
