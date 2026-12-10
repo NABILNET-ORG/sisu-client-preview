@@ -3,24 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>اختبار المعاينة · مقترح حملة سيسو</title>
+<title>Nabilnet.ai · اختبار المعاينة · مقترح حملة سيسو</title>
+<link rel="preload" href="assets/fonts/IBMPlexSansArabic-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <style>
+@font-face{font-family:"IBM Plex Sans Arabic";src:url("assets/fonts/IBMPlexSansArabic-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url("assets/fonts/IBMPlexSansArabic-SemiBold.ttf") format("truetype");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url("assets/fonts/IBMPlexSansArabic-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
 :root{--paper:#f8f5ed;--forest:#172c25;--coral:#a94434;--muted:#52605a;--line:#cec9bb;--light:#f0eee2}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--forest);font:400 1rem/1.55 "Instrument Sans","Arial",sans-serif}
-[dir=rtl] body{font-family:"Kantumruy Pro","Tahoma","Arial",sans-serif}
+[dir=rtl] body{font-family:"IBM Plex Sans Arabic",Tahoma,Arial,sans-serif}
 a{color:inherit;text-underline-offset:.25em}a:focus-visible{outline:2px solid var(--coral);outline-offset:5px}
 .wrapper{width:min(100% - 48px,1120px);margin:auto}.site-nav{border-bottom:1px solid var(--line)}
-nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:1rem}.wordmark{font-weight:800;text-decoration:none;letter-spacing:.16em}
+nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:1rem}.wordmark{font-weight:700;text-decoration:none;letter-spacing:.16em}
 nav ul{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem 1.25rem;list-style:none;padding:0;margin:0}
 nav ul a{text-decoration:none;font-size:.875rem}nav ul a:hover{text-decoration:underline}
 .lang{padding:.35rem .75rem;border:1px solid var(--line);border-radius:5rem}
 h1,h2,h3,p,dd,dl,ol{margin:0}h1,h2{font-family:"Instrument Serif","Georgia",serif;font-weight:400;line-height:1.05}
-[dir=rtl] h1,[dir=rtl] h2{font-family:"Tahoma","Arial",sans-serif;font-weight:700;line-height:1.2}
+[dir=rtl] h1,[dir=rtl] h2{font-family:"IBM Plex Sans Arabic",Tahoma,Arial,sans-serif;font-weight:700;line-height:1.2}
 h1{font-size:clamp(3.35rem,9vw,8rem);letter-spacing:-.055em}
 h2{font-size:clamp(2.25rem,5.3vw,3.85rem);letter-spacing:-.035em}
 [dir=rtl] h1,[dir=rtl] h2,[dir=rtl] .eyebrow,[dir=rtl] .wordmark{letter-spacing:0}
 [dir=rtl] h1{font-size:clamp(2.8rem,8vw,5.55rem)}
-h3{font-size:1.05rem;line-height:1.3;font-weight:800}.eyebrow{font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--coral)}
+h3{font-size:1.05rem;line-height:1.3;font-weight:700}.eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--coral)}
 .hero{display:grid;grid-template-columns:1.48fr 1fr;gap:3.5rem;align-items:end;padding:5.75rem 0 4.75rem}
 .hero p:not(.eyebrow){max-width:44ch}.hero .lede{font-size:1.2rem;margin:1.2rem 0}.hero h1{margin-top:1rem}
 .hero .recipient{color:var(--muted);font-size:.875rem}
@@ -28,15 +32,15 @@ h3{font-size:1.05rem;line-height:1.3;font-weight:800}.eyebrow{font-size:.75rem;f
 .action.primary{background:var(--forest);color:var(--paper)}.action.primary:hover{background:var(--coral);border-color:var(--coral)}
 .action:hover{background:var(--light)}.actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.6rem}
 .budget{border:1px solid var(--line);border-radius:1.25rem;padding:1.75rem;background:var(--light)}
-.amount{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.1;font-weight:750;letter-spacing:-.07em;margin:.35rem 0 1.05rem}
-.budget dl div{display:flex;justify-content:space-between;gap:1.25rem;border-top:1px solid var(--line);padding:.65rem 0}.budget dd{font-weight:750;white-space:nowrap}
+.amount{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.1;font-weight:700;letter-spacing:-.07em;margin:.35rem 0 1.05rem}
+.budget dl div{display:flex;justify-content:space-between;gap:1.25rem;border-top:1px solid var(--line);padding:.65rem 0}.budget dd{font-weight:700;white-space:nowrap}
 .budget p:last-child{font-size:.87rem;color:var(--muted);margin-top:.6rem}
 section{padding:3.3rem 0;border-top:1px solid var(--line)}section h2{margin-bottom:1.1rem}.intro{max-width:70ch;color:var(--muted);margin-bottom:1.45rem}
 .prototypes{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.9rem}
 .prototypes li{border-top:2px solid var(--forest);padding-top:.9rem}.prototypes b{display:block;margin-top:.6rem}.prototypes li p{margin-top:.4rem}
 .grid3,.grid2{display:grid;gap:1rem}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .card{padding:1.25rem;border:1px solid var(--line);border-radius:.85rem}.card p,.card ul{margin-top:.65rem}.card ul{margin-bottom:0;padding-inline-start:1rem}
-.card li+li{margin-top:.45rem}.gate{display:block;color:var(--coral);font-weight:750;margin-top:.8rem}
+.card li+li{margin-top:.45rem}.gate{display:block;color:var(--coral);font-weight:700;margin-top:.8rem}
 .dark{background:var(--forest);color:var(--paper);padding:3.3rem 0}.dark .eyebrow{color:#efa899}.dark p:not(.eyebrow){color:#edeee1}.dark .card{border-color:#6d7d6d}
 .milestones .card .eyebrow{margin:0 0 .5rem}.fine{font-size:.87rem;color:var(--muted);margin-top:1.15rem}
 .foot{padding:1.3rem 0 2rem;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
@@ -44,20 +48,27 @@ section{padding:3.3rem 0;border-top:1px solid var(--line)}section h2{margin-bott
 @media(max-width:620px){.wrapper{width:min(100% - 32px,1120px)}nav{padding:.7rem 0;align-items:flex-start;flex-direction:column;gap:.6rem}.grid3,.grid2{grid-template-columns:1fr}.prototypes{grid-template-columns:repeat(2,minmax(0,1fr))}section,.dark{padding:2.35rem 0}
 }
 @media(print){.site-nav,.actions{display:none}.wrapper{width:auto}.hero{padding:0 0 1.25rem}.card,.budget,.prototypes li{break-inside:avoid}.dark{background:white;color:var(--forest)}.dark p:not(.eyebrow){color:var(--forest)}section,.dark{padding:1.2rem 0}}
-.allocation{margin-top:1.6rem;padding-top:1.1rem;border-top:1px solid var(--line)}.allocation table{border-collapse:collapse;margin-top:.7rem;width:100%;font-size:.92rem}.allocation th,.allocation td{padding:.55rem .4rem;border-bottom:1px solid var(--line);text-align:start}.allocation td{white-space:nowrap}.allocation tfoot{font-weight:750}@media(print){.allocation{break-inside:avoid}}
+.allocation{margin-top:1.6rem;padding-top:1.1rem;border-top:1px solid var(--line)}.allocation table{border-collapse:collapse;margin-top:.7rem;width:100%;font-size:.92rem}.allocation th,.allocation td{padding:.55rem .4rem;border-bottom:1px solid var(--line);text-align:start}.allocation td{white-space:nowrap}.allocation tfoot{font-weight:700}@media(print){.allocation{break-inside:avoid}}
 .comparison{margin-bottom:1.6rem;background:var(--light)}.comparison a{display:inline-block;margin-top:.7rem;font-weight:bold} @media print{h2,h3{break-after:avoid} .prototypes,.grid3,.grid2{break-inside:avoid} .comparison{padding:.8rem}}
 .sisu-mark{display:block;width:clamp(82px,8vw,110px);height:auto}
 .wordmark{display:inline-block;padding-block:12px}
 @media(max-width:620px){.wordmark{padding:0}.sisu-mark{width:80px}}
 @media print{.site-nav{display:block;border:none}.site-nav nav{min-height:auto;padding:0}.site-nav ul{display:none}.wordmark{padding:0 0 8pt}.sisu-mark{width:65pt}}
 @media print{#podcast{break-inside:avoid} #podcast h2{font-size:18pt;margin-bottom:8pt} #podcast .card{font-size:9.5pt;line-height:1.4} #podcast .card p{margin-top:5pt}}
-#recording-guide h2{margin-top:.55rem}#recording-guide .card[lang]{background:var(--light)}#recording-guide [lang=ar]{font-family:Tahoma,Arial,sans-serif;line-height:1.75}#recording-guide .grid2{margin-top:1rem}#recording-guide .delivery{border-inline-start:3px solid var(--coral);padding-inline-start:1rem;margin-top:1.2rem}
+#recording-guide h2{margin-top:.55rem}#recording-guide .card[lang]{background:var(--light)}#recording-guide [lang=ar]{font-family:"IBM Plex Sans Arabic",Tahoma,Arial,sans-serif;line-height:1.75}#recording-guide .grid2{margin-top:1rem}#recording-guide .delivery{border-inline-start:3px solid var(--coral);padding-inline-start:1rem;margin-top:1.2rem}
 @media print{#recording-guide{break-before:page;break-after:page;padding:0;border:0;font-size:10.8pt;line-height:1.45}#recording-guide h2{margin:5pt 0 9pt}#recording-guide h3{font-size:12pt}#recording-guide .grid2{gap:8pt;margin-top:9pt}#recording-guide .card{padding:9pt}#recording-guide .card p{margin-top:4pt}#recording-guide .delivery{margin-top:10pt}#recording-guide [lang=ar]{line-height:1.55}}
 .example{margin-top:1.3rem;padding:1.15rem 1.4rem;border-inline-start:3px solid var(--coral);background:var(--light)}
-.example p+p{margin-top:.55rem}.example a{font-weight:bold}.allocation table{font-variant-numeric:tabular-nums}.allocation tfoot{background:var(--light)}.allocation td:last-child{font-weight:750}
+.example p+p{margin-top:.55rem}.example a{font-weight:bold}.allocation table{font-variant-numeric:tabular-nums}.allocation tfoot{background:var(--light)}.allocation td:last-child{font-weight:700}
 [dir=rtl] .amount{letter-spacing:0}[dir=rtl] .card p{line-height:1.7}
 @media(max-width:620px){.allocation table{font-size:.8rem;table-layout:fixed}.allocation th,.allocation td{padding:.55rem .12rem;overflow-wrap:anywhere}.allocation th:first-child{width:29%}.amount{font-size:2.4rem}.hero h1{font-size:clamp(2.7rem,13vw,4rem)}}
 @media print{.formats{break-before:page}.example{margin-top:10pt;padding:9pt}.example p+p{margin-top:4pt}.allocation{margin-top:14pt;padding-top:10pt}.allocation th,.allocation td{padding:6pt}.allocation table{font-size:10pt}.start{break-before:page}.start .card{font-size:10pt}.start .grid2{gap:9pt}.start .example{margin-top:15pt} .formats h2,.dark:not(.managed-operations) h2{font-size:19pt;margin-bottom:7pt} .formats .intro{margin-bottom:7pt}.formats{padding-top:0}.grid3{gap:8pt}.hero .lede{font-size:13pt}.hero p:not(.eyebrow){max-width:60ch}.hero .amount{font-size:32pt}.hero .budget dl div{padding:5pt 0}.hero .budget p:last-child{font-size:10pt}.hero .budget{box-sizing:border-box}.hero .actions{display:flex!important;margin-top:10pt}.hero .action{padding:5pt 10pt}.hero .example{font-size:10.5pt}.dark:not(.managed-operations) .card p,#podcast .card p{line-height:1.38}.managed-operations .card{font-size:9.5pt}}
+html[lang=ar] body{font-synthesis:none}html[lang=ar] h3{font-weight:600;line-height:1.45}
+html[lang=ar] :is(nav,.action,.eyebrow,dt){font-weight:600}
+html[lang=ar] [lang=en]{font-family:Arial,sans-serif}
+@media screen{html[lang=ar] body{font-size:1.09rem;line-height:1.75}html[lang=ar] .card p{line-height:1.78}html[lang=ar] .hero h1{font-size:clamp(2.6rem,6.3vw,5.15rem);line-height:1.3}html[lang=ar] h2{font-size:clamp(2rem,4.2vw,3.2rem);line-height:1.35}html[lang=ar] h3{font-size:1.22rem}html[lang=ar] .eyebrow{font-size:.91rem}html[lang=ar] .amount{line-height:1.35}html[lang=ar] .hero .lede{font-size:1.3rem}html[lang=ar] .fine,html[lang=ar] .recipient,html[lang=ar] .budget p:last-child,html[lang=ar] nav ul a{font-size:1rem}html[lang=ar] .budget dl div{gap:.5rem}html[lang=ar] .prototypes li{font-size:1rem}}
+@media print{html[lang=ar] body{font-size:11pt}html[lang=ar] .fine,html[lang=ar] .comparison p,html[lang=ar] .prototypes,html[lang=ar] #podcast .card,html[lang=ar] .dark .card{font-size:10pt}html[lang=ar] .managed-operations .card,html[lang=ar] .start .card{font-size:11pt}html[lang=ar] #recording-guide{font-size:11.4pt}html[lang=ar] .amount{line-height:1.25}html[lang=ar] .card p{line-height:1.48}html[lang=ar] #recording-guide{line-height:1.46}html[lang=ar] .formats .card p{line-height:1.36}}
+.hero .recipient{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem 1.1rem;max-width:none;font-size:1rem}.recipient span:first-child{font-weight:600;color:var(--forest)}.studio{display:inline-block;font-family:Arial,sans-serif;color:var(--coral);font-size:1.12em;letter-spacing:-.025em;font-weight:700;text-decoration-thickness:1px}.site-option p{max-width:85ch}.site-option p strong{color:var(--forest)}
+@media print{.hero .recipient{font-size:10pt}.site-option p{max-width:none}.site-option{break-inside:avoid}.foot{font-size:9.5pt}}
 </style>
 <link rel="icon" href="assets/sisu-logo.png">
 </head>
@@ -71,8 +82,8 @@ section{padding:3.3rem 0;border-top:1px solid var(--line)}section h2{margin-bott
 <div><p class="eyebrow">سيسو العقارية دبي · مقترح لثلاثة أشهر</p>
 <h1>اختبار المعاينة</h1>
 <p class="lede">ستة وكلاء من سيسو يغطّون ست مناطق في دبي. كل أسبوع، يجد المشتري أو المالك إجابة عملية من الوكيل المتخصّص في المنطقة، ويتواصل معه مباشرةً لحجز معاينة أو بحث بيع عقاره.</p>
-<p class="recipient">إعداد <bdi>nabilnet.ai</bdi> لعمر زين، العضو المنتدب.</p>
-<div class="actions"><a class="action primary" href="samples.html">شاهد نماذج الفيديو</a><a class="action" href="index.html">افتح عرض الصفحة</a></div>
+<p class="recipient"><span>مقدّم من <a class="studio" dir="ltr" href="https://nabilnet.ai/" rel="noopener">Nabilnet.ai</a></span><span>إلى عمر زين، العضو المنتدب</span></p>
+<div class="actions"><a class="action primary" href="samples.html">شاهد نماذج الفيديو</a><a class="action" href="index.html">جرّب صفحة الهبوط</a></div>
 </div>
 <aside class="budget" aria-label="ميزانية الحملة الشهرية"><p class="eyebrow">ميزانية الحملة الشهرية</p><p class="amount">٥٬٠٠٠ درهم</p>
 <dl><div><dt>إنتاج بالذكاء الاصطناعي</dt><dd>٣٬٠٠٠ درهم</dd></div><div><dt>إعلانات أو ترويج مدفوع</dt><dd>٢٬٠٠٠ درهم</dd></div></dl><p><strong>١٥٬٠٠٠ درهم على مدى ثلاثة أشهر.</strong> تعتمد سيسو الإنفاق وتتلقّى كشفًا شهريًا بالتكاليف الفعلية.</p></aside></header>
@@ -126,7 +137,7 @@ section{padding:3.3rem 0;border-top:1px solid var(--line)}section h2{margin-bott
 <article class="card"><h3>الوكلاء والمناطق</h3><p>حدّدوا الوكلاء الستة ومنطقة كل وكيل والجمهور الذي يريد الوصول إليه. شاركونا سؤالًا من مشترٍ وآخر من مالك في كل منطقة، من دون بيانات شخصية.</p></article>
 <article class="card"><h3>المواد المعتمدة</h3><p>استخدموا <a href="#recording-guide">دليل التسجيل</a> لكل وكيل. أرسلوا ملفات الهوية والعقارات المتاحة والمخطّطات واللقطات المصرّح باستخدامها، وحدّدوا من يؤكّد الأسعار والتوافر وأذونات الإعلان.</p></article>
 <article class="card"><h3>الصورة والصوت والنشر</h3><p>نتّفق خطيًا على استخدام الصورة والصوت ومقدّمي الخدمة ومدّة الحفظ وسحب الموافقة. يراجع كل وكيل نموذجًا، وتعتمد سيسو النصوص والترجمات والنسخ النهائية، مع موافقة مستقلة لكل من النشر العادي والإعلانات المدفوعة.</p></article>
-<article class="card"><h3>الحسابات والاستفسارات</h3><p>حدّدوا الحسابات الرسمية ومن يتابع المكالمات وواتساب والنماذج والرسائل الخاصة. نودّ الاطّلاع على طريقة توزيع استفسار تجريبي في نظام إدارة علاقات العملاء. نتّفق على صلاحية محدودة لاحقًا عند الحاجة، ولا تتطلّب المراجعة كلمات مرور أو سجلات عملاء.</p></article></div><div class="example"><h3>ما سنعرضه في الاجتماع</h3><p>نعرض كيف ينتقل المشاهد من الفيديو إلى صفحة المنطقة ثم إلى الوكيل. مثلًا، قد تطلب عائلة مهتمّة بمشروع «ذا فالي» منزلين بحديقتين مظلّلتين ضمن ميزانيتها. عندها يرسل الوكيل خيارين مناسبين ويقترح موعدًا للمعاينة.</p><p>الصفحة التفاعلية نموذج للمعاينة. ويتطلّب ربطها بالعقارات المتاحة ونظام إدارة علاقات العملاء مراجعة مستقلة للموقع والصلاحيات اللازمة.</p></div><div class="example"><h3>اجتماع التخطيط الأول</h3><p>أستاذ عمر، ما المنطقتان اللتان تودّ أن نبدأ بهما؟ ومن سيعتمد جدول النشر الأسبوعي ويتابع الاستفسارات؟ بعد الاتفاق على الأولويات، نرسل النصوص الأولى ومواعيد النشر المقترحة ونموذج التقرير الشهري للمراجعة.</p><p><a href="samples.html">مشاهدة النماذج</a> · <a href="index.html">تجربة الصفحة التفاعلية</a></p></div>
+<article class="card"><h3>الحسابات والاستفسارات</h3><p>حدّدوا الحسابات الرسمية ومن يتابع المكالمات وواتساب والنماذج والرسائل الخاصة. نودّ الاطّلاع على طريقة توزيع استفسار تجريبي في نظام إدارة علاقات العملاء. نتّفق على صلاحية محدودة لاحقًا عند الحاجة، ولا تتطلّب المراجعة كلمات مرور أو سجلات عملاء.</p></article></div><div class="example site-option"><h3>من صفحة الهبوط إلى موقع سيسو المتكامل</h3><p><a href="index.html">جرّبوا صفحة الهبوط التفاعلية</a>. يتحكّم الزائر بجولة الفيلا عبر التمرير، ثم يستكشف العقارات ويختار طريقة التواصل مع الوكيل. لا ترسل النسخة التجريبية أي استفسارات.</p><p><strong>إعادة بناء الموقع بالكامل.</strong> يمكن لشركة <bdi>Nabilnet.ai</bdi> تصميم موقع سيسو وتطويره من الصفر، مع البحث عن العقارات وتصفيتها على الهاتف، وصفحات العقارات والمناطق وملفّات الوكلاء.</p><p><strong>ربط اختياري بنظام إدارة علاقات العملاء <bdi>(CRM)</bdi>.</strong> يمكننا ربط الموقع بنظام سيسو ليصل كل استفسار مع بيانات العقار ومصدر الحملة واسم الوكيل المسؤول. ويمكن تحديث حالة توافر العقارات تلقائيًا إذا كان النظام يدعم ذلك. نراجع إمكانات الربط ونتّفق على نطاق أعمال الموقع والربط بصورة مستقلة عن ميزانية الحملة.</p></div><div class="example"><h3>اجتماع التخطيط الأول</h3><p>أستاذ عمر، ما المنطقتان اللتان تودّ أن نبدأ بهما؟ ومن سيعتمد جدول النشر الأسبوعي ويتابع الاستفسارات؟ بعد الاتفاق على الأولويات، نرسل النصوص الأولى ومواعيد النشر المقترحة ونموذج التقرير الشهري للمراجعة.</p><p><a href="samples.html">مشاهدة النماذج</a> · <a href="index.html">تجربة الصفحة التفاعلية</a></p></div>
 </div></section>
 <section class="dark managed-operations" id="managed-digital-operations" aria-labelledby="managed-operations-title"><div class="wrapper">
 <h2 id="managed-operations-title">إدارة العمليات الرقمية</h2>
@@ -142,6 +153,6 @@ section{padding:3.3rem 0;border-top:1px solid var(--line)}section h2{margin-bott
 <p class="fine"><strong>من أين نبدأ؟</strong> نختبر مسارًا كاملًا في مجتمع عقاري واحد، من تحديث القائمة إلى إحالة الاستفسار للوكيل والمعاينة. نتفق مع عمر على ساعات الخدمة والمسؤوليات ونطاق العمل الشهري. تبقى الحسابات والبيانات لدى سيسو، ولها الاعتماد النهائي للقوائم والوساطة والقرارات المالية. نتّفق على نطاق هذه الخدمات الإضافية بصورة مستقلة عن الحملة.</p>
 </div></section>
 </main>
-<footer class="wrapper foot"><span><bdi>nabilnet.ai</bdi> · مراجعة الحملة</span><a href="proposal.html" lang="en">Read in English</a></footer>
+<footer class="wrapper foot"><span>مقدّم من <a class="studio" dir="ltr" href="https://nabilnet.ai/" rel="noopener">Nabilnet.ai</a> · <a dir="ltr" href="https://nabilnet.ai/">https://nabilnet.ai</a></span><a href="proposal.html" lang="en">Read in English</a></footer>
 </body>
 </html>
