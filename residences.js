@@ -28,9 +28,7 @@
     ];
     stage.style.setProperty('--progress',progress);
     const ease = t => t * t * (3 - 2 * t);
-    const focus = theme === 'blue'
-      ? 86 - 25 * ease(clamp((progress - .36) / .30)) - 46 * ease(clamp((progress - .72) / .21))
-      : 50 - 35 * ease(clamp((progress - .78) / .21));
+    const focus = 86 - 25 * ease(clamp((progress - .36) / .30)) - 46 * ease(clamp((progress - .72) / .21));
     stage.style.setProperty('--focus',focus + '%');
     const current = progress < first * .73 ? 0 : progress < (first + second) / 2 ? 1 : progress < .8 ? 2 : 3;
     stage.classList.toggle('showcase', current === 3 || playing);
@@ -112,8 +110,10 @@
     clip.muted = clip.playsInline = true;
     clip.hidden = true;
     clip.setAttribute('aria-hidden','true');
-    clip.poster = 'assets/sisu-villa-scroll-poster.jpg';
-    clip.src = 'assets/villa-garden' + (matchMedia('(max-width: 640px)').matches ? '-mobile' : '') + '.mp4';
+    clip.preload = 'auto';
+    const mobile = films.blue.currentSrc.includes('-mobile.mp4') ||
+      (!films.blue.currentSrc && matchMedia('(max-width: 640px)').matches);
+    clip.src = 'assets/villa-garden' + (mobile ? '-mobile' : '') + '.mp4?v=gold13';
     stage.prepend(clip);
     connect(clip);
     clip.addEventListener('error',() => {
@@ -139,7 +139,7 @@
       if (pending !== next) return;
       if (clip.readyState < 2) { clip.addEventListener('canplay',reveal,{once:true}); return; }
       const time = Math.max(0,clip.duration - .012) * progress;
-      if (Math.abs(clip.currentTime - time) > .02) {
+      if (Math.abs(clip.currentTime - time) > .001) {
         clip.addEventListener('seeked',reveal,{once:true});
         clip.currentTime = time;
         return;
