@@ -3,81 +3,100 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#171410">
-  <title>SISU Real Estate | A closer look at Dubai living</title>
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#161611">
+  <title>SISU Real Estate — Dubai homes, bought and sold</title>
   <link rel="icon" href="assets/sisu-logo.png">
-  <link rel="preload" href="assets/sisu-villa-scroll-poster.jpg" as="image">
   <link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=transparent-brand">
-  <script src="villa-scroll.js?v=cinematic" defer></script>
-  <script src="property-gallery.js?v=cinematic" defer></script>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="residences.css">
+  <script src="media/film-data.js" defer></script>
+  <script src="media/players.js" defer></script>
+  <script src="residences.js" defer></script>
 </head>
 <body id="top">
-  <a class="skip-link" href="#properties">Skip villa walkthrough</a>
+  <a class="skip" href="#properties">Skip villa tour</a>
   <main>
-    <section class="villa-track" aria-labelledby="hero-title">
-      <div class="villa-stage">
-        <div class="villa-visual" aria-hidden="true">
-          <video class="villa-video" data-src="assets/sisu-villa-scroll.mp4" data-mobile-src="assets/sisu-villa-scroll-mobile.mp4" poster="assets/sisu-villa-scroll-poster.jpg" preload="auto" muted playsinline></video>
-        </div>
-        <header class="villa-header wrap">
-          <a class="brand" href="#top" aria-label="SISU Real Estate home">
-            <img src="assets/sisu-logo.png" width="532" height="446" alt="SISU Real Estate">
-          </a>
-          <nav aria-label="Main navigation">
-            <a href="#properties">Properties</a>
-            <a href="https://www.sisudubai.com/communities">Communities</a>
-            <a href="#about">About SISU</a>
+    <section class="tour" aria-label="A Dubai villa in four scenes">
+      <div class="stage-view">
+        <video class="walk" aria-hidden="true" muted playsinline preload="auto" poster="assets/blue-interior.webp">
+          <source src="assets/villa-blue-mobile.mp4" media="(max-width: 640px)">
+          <source src="assets/villa-blue.mp4">
+        </video>
+        <header class="wrap">
+          <a class="brand" href="#top"><img width="532" height="446" src="assets/sisu-logo.png" alt="SISU Real Estate"></a>
+          <nav aria-label="Main">
+            <a href="#properties">Buy</a><a href="#sell">Sell</a><a href="#team">Our agents</a><a href="#light">Day &amp; night</a>
           </nav>
-          <a class="button button-glass" href="https://nabilnet-org.github.io/sisu-client-preview/proposal.html">View proposal <span aria-hidden="true">↗</span></a>
+          <div class="links"><a href="samples.html">Sample videos</a><a class="pill" href="proposal.html">View proposal <span>↗</span></a></div>
         </header>
-        <div class="villa-content wrap">
-          <div class="villa-intro">
-            <p class="eyebrow">SISU Real Estate · Dubai</p>
-            <h1 id="hero-title">A closer look&nbsp;at<br><em>Dubai living.</em></h1>
-            <p class="villa-summary">Step inside a villa concept, then discover homes from the SISU portfolio.</p>
-            <a class="villa-property-link" href="#properties">Explore properties <span aria-hidden="true">↓</span></a>
+        <div class="lighting wrap" role="group" aria-label="Tour lighting">
+          <button data-light="blue" aria-pressed="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 15A9 9 0 0 1 9 3.5 9 9 0 1 0 20.5 15Z"/></svg>Blue hour</button>
+          <button data-light="day" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>Golden hour</button>
+        </div>
+        <div class="story wrap">
+          <div class="scene active">
+            <p class="kicker">Dubai &nbsp; / &nbsp; Residential resale</p>
+            <h1>Find your place<br><em>in Dubai.</em></h1>
+            <div class="actions"><a class="pill solid" href="#properties">Find a home <span>↗</span></a><a class="pill" href="#sell">Sell my home <span>↗</span></a></div>
+          </div>
+          <div class="scene" inert>
+            <p class="kicker">On the terrace</p>
+            <h2>What can guests see<br><em>from the door?</em></h2>
+            <button class="film-link" data-film="racha"><i class="disc"></i>Walk through with Racha</button>
+          </div>
+          <div class="scene" inert>
+            <p class="kicker">Outdoor living</p>
+            <h2>More space,<br><em>or more shade?</em></h2>
+            <button class="film-link" data-film="podcast"><i class="disc"></i>Hear Ahmad &amp; Nahla debate</button>
           </div>
         </div>
-        <div class="villa-footer wrap">
-          <div class="villa-ui" role="group" aria-label="Villa walkthrough" hidden>
-            <p class="villa-instruction">Scroll to explore <span aria-hidden="true">↓</span></p>
-            <div class="villa-progress" aria-hidden="true"><span></span></div>
-            <div class="villa-chapters">
-              <button type="button" data-time="0" aria-current="true"><img src="assets/villa-interior.webp" alt="" width="256" height="144">Interior</button>
-              <button type="button" data-time="0.62"><img src="assets/villa-terrace.webp" alt="" width="256" height="144">Terrace</button>
-              <button type="button" data-time="1"><img src="assets/villa-garden.webp" alt="" width="256" height="144">Garden</button>
+        <div class="tour-footer wrap">
+          <div class="remote">
+            <button class="play disc" aria-label="Play villa tour"></button>
+            <div class="track">
+              <div class="rail"><i></i></div>
+              <div class="chapters">
+                <button data-position="0" aria-current="true">01 &nbsp; Interior</button>
+                <button data-position=".46">02 &nbsp; Terrace</button>
+                <button data-position=".71">03 &nbsp; Garden</button>
+                <button data-position="1">04 &nbsp; Villa</button>
+              </div>
             </div>
           </div>
-          <button class="button button-glass villa-start" type="button" hidden>Start villa walkthrough <span aria-hidden="true">→</span></button>
-          <p class="villa-status" role="status" hidden></p>
-          <p class="villa-caption">AI-generated villa concept · Fictional property</p>
+          <a class="scroll" href="#light"><span>↓</span> Scroll to explore</a>
+          <small>AI villa concept &nbsp; / &nbsp; Preview only</small>
         </div>
       </div>
     </section>
 
-    <section id="properties" class="properties" aria-labelledby="properties-title">
-      <div class="wrap">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Selected listings</p>
-            <h2 id="properties-title">Find the right <em>address.</em></h2>
-          </div>
-          <p class="lead">Explore three homes from SISU’s Dubai portfolio.</p>
-        </div>
-        <div class="property-gallery">
-          <div class="property-tabs" role="tablist" aria-label="Select a property" hidden>
-            <button type="button" role="tab" id="rivana-tab" aria-controls="rivana-panel" aria-selected="true">Rivana <small>The Valley</small></button>
-            <button type="button" role="tab" id="club-tab" aria-controls="club-panel" aria-selected="false" tabindex="-1">Club Villa <small>Dubai Hills Estate</small></button>
-            <button type="button" role="tab" id="creek-tab" aria-controls="creek-panel" aria-selected="false" tabindex="-1">Address Harbour Point <small>Dubai Creek Harbour</small></button>
-          </div>
-          <article class="property" id="rivana-panel">
+    <section id="light" class="wrap block">
+      <div class="heading">
+        <div><p class="kicker">The second viewing</p><h2>Same terrace. <em>Different light.</em></h2></div>
+        <button data-film="omar" class="film-link"><i class="disc"></i>Omar on viewing twice</button>
+      </div>
+      <div class="compare">
+        <img src="assets/terrace-night.webp" alt="The villa terrace at blue hour with garden lights on" loading="lazy">
+        <img class="day" src="assets/villa-terrace-finale.webp" alt="The same outdoor table and garden in late afternoon sunlight" loading="lazy">
+        <div class="divider"><span>‹&nbsp; ›</span></div>
+        <div class="time"><span>Afternoon</span><span>Evening</span></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Portion of terrace in afternoon light" aria-valuetext="50% afternoon, 50% evening">
+      </div>
+      <div class="under"><p>Drag the line to see how the light changes.</p><small>AI illustration</small></div>
+    </section>
+
+    <section id="properties" class="wrap block">
+      <div class="heading">
+        <div><p class="kicker">Selected homes</p><h2>Three ways to <em>live in Dubai.</em></h2></div>
+        <button id="compare-homes" class="pill">Compare homes <span>⇄</span></button>
+      </div>
+      <div class="collection">
+        <article class="property" id="rivana-panel">
             <figure class="property-image">
               <img src="assets/rivana-waterfront.webp" alt="Rivana villas from across the water" loading="lazy" decoding="async">
             </figure>
             <div class="property-copy">
-              <p class="eyebrow">The Valley · Villa</p>
+              <p class="kicker">The Valley · Villa</p>
               <h3>Rivana</h3>
               <p class="price">AED 4,100,000</p>
               <dl class="property-facts">
@@ -85,15 +104,15 @@
                 <div><dt>Bathrooms</dt><dd>5</dd></div>
                 <div><dt>Built-up</dt><dd>3,306 sq ft</dd></div>
               </dl>
-              <a class="text-link" href="https://www.sisudubai.com/listings-details/the-valley-rivana-villa-for-sale/r/rec0Npawws1AoebRq">View Rivana listing <span aria-hidden="true">↗</span></a>
+              <div class="card-links"><button class="enquire" data-view="Rivana">Arrange a viewing <span>↗</span></button><a class="text-link" href="https://www.sisudubai.com/listings-details/the-valley-rivana-villa-for-sale/r/rec0Npawws1AoebRq">Listing <span aria-hidden="true">↗</span></a></div>
             </div>
           </article>
-          <article class="property" id="club-panel">
+<article class="property" id="club-panel">
             <figure class="property-image">
               <img src="assets/club-villa.jpg" alt="Bedroom in the Club Villa at Dubai Hills Estate" loading="lazy" decoding="async">
             </figure>
             <div class="property-copy">
-              <p class="eyebrow">Dubai Hills Estate · Villa</p>
+              <p class="kicker">Dubai Hills Estate · Villa</p>
               <h3>Club Villa</h3>
               <p class="price">AED 10,600,000</p>
               <dl class="property-facts">
@@ -101,15 +120,15 @@
                 <div><dt>Bathrooms</dt><dd>4</dd></div>
                 <div><dt>Built-up</dt><dd>2,855 sq ft</dd></div>
               </dl>
-              <a class="text-link" href="https://www.sisudubai.com/listings-details?recordId=rec6xoZTDTDoJc3JR">View Club Villa listing <span aria-hidden="true">↗</span></a>
+              <div class="card-links"><button class="enquire" data-view="Club Villa">Arrange a viewing <span>↗</span></button><a class="text-link" href="https://www.sisudubai.com/listings-details?recordId=rec6xoZTDTDoJc3JR">Listing <span aria-hidden="true">↗</span></a></div>
             </div>
           </article>
-          <article class="property" id="creek-panel">
+<article class="property" id="creek-panel">
             <figure class="property-image">
               <img src="assets/creek-view.jpg" alt="Dubai’s skyline and creek viewed from the apartment’s living room" loading="lazy" decoding="async">
             </figure>
             <div class="property-copy">
-              <p class="eyebrow">Dubai Creek Harbour · Apartment</p>
+              <p class="kicker">Dubai Creek Harbour · Apartment</p>
               <h3>Address Harbour Point</h3>
               <p class="price">AED 4,999,999</p>
               <dl class="property-facts">
@@ -117,62 +136,170 @@
                 <div><dt>Bathrooms</dt><dd>3</dd></div>
                 <div><dt>Built-up</dt><dd>1,426 sq ft</dd></div>
               </dl>
-              <a class="text-link" href="https://www.sisudubai.com/listings-details/dubai-creek-harbour-address-harbour-point-tower-1-apartment-for-sale/r/rec1Sz9qwdV3yJ4LY">View Address Harbour Point listing <span aria-hidden="true">↗</span></a>
+              <div class="card-links"><button class="enquire" data-view="Address Harbour Point">Arrange a viewing <span>↗</span></button><a class="text-link" href="https://www.sisudubai.com/listings-details/dubai-creek-harbour-address-harbour-point-tower-1-apartment-for-sale/r/rec1Sz9qwdV3yJ4LY">Listing <span aria-hidden="true">↗</span></a></div>
             </div>
           </article>
-        </div>
-        <div class="properties-footer">
-          <p class="listing-note">Check the original listings for current prices and availability.</p>
-          <a class="text-link" href="https://www.sisudubai.com/listings">View all SISU listings <span aria-hidden="true">↗</span></a>
-        </div>
+      </div>
+      <div class="under"><p>Preview prices. Confirm current details and availability with SISU.</p>
+        <a href="https://www.sisudubai.com/listings">All listings ↗</a>
       </div>
     </section>
 
-    <section id="about" class="about" aria-labelledby="about-title">
-      <div class="wrap about-inner">
-        <div class="about-copy">
-          <p class="eyebrow">Meet SISU</p>
-          <h2 id="about-title">Choose SISU.<br><em>Choose resilience.</em></h2>
-          <p class="lead">Talk to the SISU team about your plans, the Dubai communities you’re considering and the homes you’d like to view.</p>
-          <a class="button button-outline" href="https://www.sisudubai.com/contact-us">Speak with SISU <span aria-hidden="true">↗</span></a>
-        </div>
-        <figure class="film">
-          <video controls playsinline preload="none" poster="assets/sisu-video-poster.jpg" width="1080" height="1920" aria-label="SISU Real Estate company film">
-            <source src="assets/sisu-homepage.mp4" type="video/mp4">
-            <a href="https://www.sisudubai.com/">Watch the film on the SISU homepage</a>
-          </video>
-          <figcaption>SISU Real Estate company film</figcaption>
-        </figure>
+    <section id="sell">
+      <div class="wrap">
+        <p class="kicker">For owners</p>
+        <h2>What could your<br><em>home sell for?</em></h2>
+        <p class="lead">Ask SISU how recent sales, upgrades and the position of your home could affect your asking price.</p>
+        <form id="owner">
+          <label>Community<input name="community" placeholder="e.g. Dubai Hills Estate" autocomplete="off" maxlength="80" pattern=".*\S.*" required></label>
+          <label>Home type<select name="kind"><option>Villa</option><option>Townhouse</option><option>Apartment</option></select></label>
+          <button class="pill solid">Preview my enquiry <span>↗</span></button>
+        </form>
       </div>
     </section>
 
-    <section class="proposal-callout" aria-labelledby="proposal-title">
-      <div class="wrap proposal-inner">
-        <div>
-          <p class="eyebrow">Prepared for SISU Real Estate</p>
-          <h2 id="proposal-title">A closer look at <em>what’s next.</em></h2>
+    <section id="team" class="wrap block">
+      <div class="heading">
+        <div><p class="kicker">Meet the team</p><h2>A local <em>perspective.</em></h2></div>
+        <p class="lead">See what each agent checks at a viewing. These short films use AI versions of the team’s voices and likenesses with their permission.</p>
+      </div>
+      <div class="portraits">
+        <button data-film="omar" class="portrait">
+          <img src="media/omar.jpg" alt="" loading="lazy" width="540" height="960">
+          <span class="clock">00:30</span><span class="disc" aria-hidden="true"></span>
+          <strong>Omar Zein</strong><span class="topic">The second viewing</span>
+        </button>
+        <button data-film="racha" class="portrait">
+          <img src="media/racha.jpg" alt="" loading="lazy" width="540" height="960">
+          <span class="clock">00:30</span><span class="disc" aria-hidden="true"></span>
+          <strong>Racha Al Banna</strong><span class="topic">Inside the villa</span>
+        </button>
+        <button data-film="houssam" class="portrait">
+          <img src="media/houssam.jpg" alt="" loading="lazy" width="540" height="960">
+          <span class="clock">00:30</span><span class="disc" aria-hidden="true"></span>
+          <strong>Houssam Naaman</strong><span class="topic">The walk to the metro</span>
+        </button>
+        <button data-film="abed" class="portrait">
+          <img src="media/abed.jpg" alt="" loading="lazy" width="540" height="960">
+          <span class="clock">00:30</span><span class="disc" aria-hidden="true"></span>
+          <strong>Abed Al Haj</strong><span class="topic">Two plots, two views</span>
+        </button>
+      </div>
+      <div class="conversation">
+        <button data-film="podcast" aria-label="Play Ahmad and Nahla’s garden debate"><img loading="lazy" width="1280" height="720" src="media/podcast.jpg" alt="Ahmad and Nahla in conversation"></button>
+        <div><p class="kicker">SISU conversations &nbsp; / &nbsp; 00:45</p>
+          <h3>Ahmad Albanna<br><em>&amp; Nahla Saad</em></h3>
+          <p class="lead">Would you trade a larger garden for a shaded spot to have your morning coffee?</p>
+          <button data-film="podcast" class="film-link"><i class="disc"></i>Watch the discussion</button>
         </div>
-        <div class="proposal-actions">
-          <a class="button button-ivory" href="https://nabilnet-org.github.io/sisu-client-preview/proposal.html">View proposal <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="https://nabilnet-org.github.io/sisu-client-preview/proposal-ar.html"><span lang="ar" dir="rtl">المقترح بالعربية</span> <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="https://nabilnet-org.github.io/sisu-client-preview/samples.html">Creative samples <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="closing">
+      <div class="wrap">
+        <p class="kicker">Prepared for SISU Real Estate</p>
+        <h2>Your campaign <em>preview.</em></h2>
+        <div class="actions"><a class="pill solid" href="proposal.html">View proposal <span>↗</span></a>
+          <a href="proposal-ar.html" lang="ar" dir="rtl">المقترح بالعربية</a><a href="samples.html">Creative samples ↗</a>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <div>
-        <p>SISU Real Estate · Dubai, UAE</p>
-        <p class="preview-label">Landing page preview</p>
-      </div>
-      <nav aria-label="Footer navigation">
-        <a href="https://www.sisudubai.com/">Official website</a>
-        <a href="https://www.instagram.com/sisudubai/?hl=en">Instagram</a>
-        <a href="https://www.sisudubai.com/contact-us">Contact</a>
-      </nav>
-    </div>
+  <footer class="wrap">
+    <a class="brand" href="#top"><img width="532" height="446" src="assets/sisu-logo.png" alt="SISU Real Estate"></a>
+    <nav aria-label="Footer">
+      <button id="company">SISU film</button><a href="https://www.sisudubai.com/">Official website ↗</a>
+      <a href="https://www.instagram.com/sisudubai/">Instagram ↗</a><a href="https://www.sisudubai.com/contact-us">Contact ↗</a>
+    </nav>
+    <a href="https://nabilnet.ai/">NABILNET.AI ↗</a>
   </footer>
+  <dialog id="viewer" aria-label="Film player">
+    <form method="dialog"><button>Close ×</button></form>
+      <article data-player="omar" hidden>
+        <div class="stage">
+          <div class="frame">
+            <video playsinline controls preload="none" controlslist="nofullscreen noremoteplayback" disablepictureinpicture poster="media/omar.jpg" aria-label="Omar Zein · The second viewing" src="media/omar-1080p.mp4"></video>
+            <div class="caption" hidden></div>
+          </div>
+          <div class="controls">
+            <label>Captions<select class="lang"><option value="off">Off</option><option value="en" selected>English</option><option value="ar" lang="ar">العربية</option></select></label>
+            <label>Resolution<select class="quality"><option value="1080p" selected>1080p Upscaled</option><option value="480p">480p Original</option></select></label>
+            <button type="button">Full screen</button>
+          </div>
+          <div role="status"></div>
+        </div>
+      </article>
+      <article data-player="racha" hidden>
+        <div class="stage">
+          <div class="frame">
+            <video playsinline controls preload="none" controlslist="nofullscreen noremoteplayback" disablepictureinpicture poster="media/racha.jpg" aria-label="Racha Al Banna · Inside the villa" src="media/racha-1080p.mp4"></video>
+            <div class="caption" hidden></div>
+          </div>
+          <div class="controls">
+            <label>Captions<select class="lang"><option value="off">Off</option><option value="en" selected>English</option><option value="ar" lang="ar">العربية</option></select></label>
+            <label>Resolution<select class="quality"><option value="1080p" selected>1080p Upscaled</option><option value="480p">480p Original</option></select></label>
+            <button type="button">Full screen</button>
+          </div>
+          <div role="status"></div>
+        </div>
+      </article>
+      <article data-player="houssam" hidden>
+        <div class="stage">
+          <div class="frame">
+            <video playsinline controls preload="none" controlslist="nofullscreen noremoteplayback" disablepictureinpicture poster="media/houssam.jpg" aria-label="Houssam Naaman · The walk to the metro" src="media/houssam-1080p.mp4"></video>
+            <div class="caption" hidden></div>
+          </div>
+          <div class="controls">
+            <label>Captions<select class="lang"><option value="off">Off</option><option value="en" selected>English</option><option value="ar" lang="ar">العربية</option></select></label>
+            <label>Resolution<select class="quality"><option value="1080p" selected>1080p Upscaled</option><option value="480p">480p Original</option></select></label>
+            <button type="button">Full screen</button>
+          </div>
+          <div role="status"></div>
+        </div>
+      </article>
+      <article data-player="abed" hidden>
+        <div class="stage">
+          <div class="frame">
+            <video playsinline controls preload="none" controlslist="nofullscreen noremoteplayback" disablepictureinpicture poster="media/abed.jpg" aria-label="Abed Al Haj · Two plots, two views" src="media/abed-1080p.mp4"></video>
+            <div class="caption" hidden></div>
+          </div>
+          <div class="controls">
+            <label>Captions<select class="lang"><option value="off">Off</option><option value="en" selected>English</option><option value="ar" lang="ar">العربية</option></select></label>
+            <label>Resolution<select class="quality"><option value="1080p" selected>1080p Upscaled</option><option value="480p">480p Original</option></select></label>
+            <button type="button">Full screen</button>
+          </div>
+          <div role="status"></div>
+        </div>
+      </article>
+      <article data-player="podcast" hidden>
+        <div class="stage">
+          <div class="frame">
+            <video playsinline controls preload="none" controlslist="nofullscreen noremoteplayback" disablepictureinpicture poster="media/podcast.jpg" aria-label="Ahmad Albanna &amp; Nahla Saad · Which garden would you actually use?" src="media/podcast-1080p.mp4"></video>
+            <div class="caption" hidden></div>
+          </div>
+          <div class="controls">
+            <label>Captions<select class="lang"><option value="off">Off</option><option value="en" selected>English</option><option value="ar" lang="ar">العربية</option></select></label>
+            <label>Resolution<select class="quality"><option value="1080p" selected>1080p Upscaled</option><option value="480p">480p Original</option></select></label>
+            <button type="button">Full screen</button>
+          </div>
+          <div role="status"></div>
+        </div>
+      </article>
+    <video id="company-film" hidden controls playsinline preload="none" poster="assets/sisu-video-poster.jpg" src="assets/sisu-homepage.mp4" aria-label="SISU company film"></video>
+  </dialog>
+  <dialog id="note" aria-label="Enquiry preview">
+    <form method="dialog"><button>Close ×</button></form>
+    <p class="kicker">Preview only · Nothing sent</p>
+    <p id="message"></p>
+    <div class="actions"><button class="pill solid" id="copy">Copy message</button>
+      <a href="https://www.sisudubai.com/contact-us">Contact SISU ↗</a></div>
+    <p role="status"></p>
+  </dialog>
+  <dialog id="homes" aria-label="Compare the three homes">
+    <form method="dialog"><button>Close ×</button></form>
+    <p class="kicker">Side by side</p>
+    <h3>Compare homes</h3>
+    <table></table>
+    <p>Based on the preview listings. Confirm details with SISU.</p>
+  </dialog>
 </body>
 </html>
